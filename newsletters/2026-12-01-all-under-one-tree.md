@@ -5,8 +5,6 @@
 **Sources:** Tesla, Inc. Form 10-K (fiscal 2025 and 2024), Forms 10-Q (2026 Q1–Q3), current reports (8-K) and quarterly update letters; Space Exploration Technologies Corp. (SpaceX) final prospectus (424B4, June 12, 2026), Forms 10-Q (2026 Q2–Q3), current reports (8-K) and earnings releases; Form D notices of Neuralink Corp. and The Boring Company (2017–2026); Anthropic, PBC Form S-1/A Amendment No. 2 (November 10, 2026) · threading: E97 (The Capacity Race)
 **Analysis:** FIR Risk Advisory, from SEC filings retrieved from EDGAR
 
-> DRAFT 2 (11/26) for Bruce's review. Not for publication. Open items are listed under SOURCE DATA → Pending.
-
 ---
 
 # FIR Risk E99 — All Under One Tree: How Elon Musk's Companies Manage Risk as One Family
@@ -279,13 +277,13 @@ The two companies file separately. Their risks don't stay separate. The best use
 
 ## Learn More
 
-- [Tesla Form 10-K, fiscal year ended December 31, 2025](https://www.sec.gov/) (link TO DO)
-- [Tesla Form 10-Q, quarter ended September 30, 2026](https://www.sec.gov/) (link TO DO)
-- [SpaceX final prospectus (424B4), June 12, 2026](https://www.sec.gov/) (link TO DO)
-- [SpaceX Form 10-Q, quarter ended September 30, 2026](https://www.sec.gov/) (link TO DO)
+- [Tesla Form 10-K, fiscal year ended December 31, 2025](https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm)
+- [Tesla Form 10-Q, quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm)
+- [SpaceX final prospectus (424B4), June 12, 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm)
+- [SpaceX Form 10-Q, quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)
 - [Anthropic, PBC Form S-1/A Amendment No. 2, November 10, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)
 - [FIR Risk Tuesday E97 — The Capacity Race](/tuesday/e97-the-capacity-race/) — big tech's risk disclosures and the race for AI capacity
-- [FIR Risk INTEL-67 — The Review Can't Stop at Onboarding](/intel/intel-67-the-review-cant-stop-at-onboarding/) — AI tools and connectors as vendors (slug TO CONFIRM)
+- [FIR Risk INTEL-67 — The Review Can't Stop at Onboarding](/intel/intel-67-the-review-cant-stop-at-onboarding/) — AI tools and connectors as vendors
 
 ---
 
@@ -394,9 +392,8 @@ Title changed 11/26 (Bruce) from "How Risk Moves Around Elon Musk's Companies" t
 
 **Disclosure:** Claude (Anthropic) drafted this analysis; FIR Platform uses Anthropic models. Section 5 quotes Anthropic's own filing about its SpaceX compute contract. ✅ Bruce double-checked the passage 11/26 (Anthropic rule): Customer B framing approved (no proof B = Anthropic, not implied). In-text disclosure line kept as in E97.
 
-**Pending:**
-- Bruce's review of draft 1.
-- Cross-check with the FIR Risk Agent once Bruce's platform ingest of TSLA/SPCX filings is complete.
-- EDGAR links for Learn More; confirm INTEL-67 slug.
-- Hero image `images/e99-all-under-one-tree.jpg` (Bruce); no company logos.
-- Edition number E99 assumed (E98 = SIGNALS 11/17).
+**Status (11/30):**
+- Bruce reviewed drafts 1–2 (11/26); PR #116 merged. Anthropic passage double-checked by Bruce.
+- Learn More EDGAR links added and checked (all 200, 11/30); INTEL-67 slug confirmed live.
+- Hero image `images/e99-all-under-one-tree.jpg` from Bruce (logos allowed on this image, Bruce 11/26).
+- Not done: FIR Risk Agent cross-check against the platform's TSLA/SPCX ingest.
