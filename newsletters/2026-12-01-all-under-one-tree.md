@@ -404,4 +404,5 @@ Title changed 11/26 (Bruce) from "How Risk Moves Around Elon Musk's Companies" t
 - Bruce reviewed drafts 1–2 (11/26); PR #116 merged. Anthropic passage double-checked by Bruce.
 - Learn More EDGAR links added and checked (all 200, 11/30); INTEL-67 slug confirmed live.
 - Hero image `images/e99-all-under-one-tree.jpg` from Bruce (logos allowed on this image, Bruce 11/26).
+- 11/30 final editorial pass merged (#122): Bottom Line + LinkedIn two-customer sentence, $729M receivable wording, unsourced "most companies" removed, U.S., Coming next = 100th edition. X post rewritten to stand alone (#123). Website live 11/30 (#59 + #60), body matches this file.
 - Not done: FIR Risk Agent cross-check against the platform's TSLA/SPCX ingest.
