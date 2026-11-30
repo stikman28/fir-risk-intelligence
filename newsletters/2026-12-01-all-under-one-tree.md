@@ -271,7 +271,7 @@ None of this means avoiding these companies. Their products lead in several mark
 
 The two companies file separately. Their risks don't stay separate. The best use of these filings is to make sure your own risk register doesn't treat them as strangers. The bigger lesson is the design itself: a deliberate choice about which risks to keep and which to pass on. Every organization can make that choice.
 
-**Coming next:** the chip family. NVIDIA, Intel, Broadcom, AMD and TSMC, the suppliers behind most of this capacity, including SpaceX's 325,000 NVIDIA GPUs.
+**Coming next: our 100th edition.** A holiday look at the chip family (NVIDIA, Intel, Broadcom, AMD and TSMC), the suppliers behind most of this capacity, including SpaceX's 325,000 NVIDIA GPUs.
 
 ---
 
