@@ -15,7 +15,7 @@ FIR Risk Advisory | Enterprise Risk Intelligence
 
 *In the third quarter, a tunnel company's fundraising added $561 million to a rocket company's profit. A director's investment firm holds about a third of that rocket company's debt. Its AI assistant can manage a robotaxi rider's inbox. And the robotaxi company's filings and the rocket company's filings describe their CEO's divided time in almost the same sentence.*
 
-*Welcome to the family. We read Tesla's and SpaceX's SEC filings side by side (every risk factor, the latest quarterly reports, every current report since SpaceX's June IPO) plus the private fundraising notices of Neuralink and The Boring Company. Together they show a group of companies that, by its own account, carries less insurance than most, and instead keeps risk inside the family and moves it around. Here is how it works, where the risks converge, and what it means for anyone who depends on them.*
+*Welcome to the family. We read Tesla's and SpaceX's SEC filings side by side (every risk factor, the latest quarterly reports, every current report since SpaceX's June IPO) plus the private fundraising notices of Neuralink and The Boring Company. Together they show a group of companies that, by its own account, carries less insurance than most, and instead keeps risk inside the family and decides where it sits. Here is how it works, where the risks converge, and what it teaches about risk strategy.*
 
 ---
 
