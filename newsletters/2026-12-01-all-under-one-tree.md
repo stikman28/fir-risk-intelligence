@@ -35,7 +35,7 @@ Risk is there to be managed. We work to understand it so organizations can adopt
 
 ## Bottom Line
 
-Tesla and SpaceX file separately, but their filings describe one family that manages risk by design: it pools risk under one roof, shares it between companies, finances it from inside, and keeps it rather than insuring it. It also builds the stack itself, from rockets and chips to robots. It works for the family. For everyone who depends on these companies, it means their risks move together, in good years and bad: one CEO whose time both list as a risk, one lender with a board seat, shared products, and now two board committees studying a combination. On top of that, SpaceX's fast-growing AI business now gets half its revenue from two customers, on contracts either side can end with 90 days' notice.
+Tesla and SpaceX file separately, but their filings describe one family that manages risk by design: it pools risk under one roof, shares it between companies, finances it from inside, and keeps it rather than insuring it. It also builds the stack itself, from rockets and chips to robots. It works for the family. For everyone who depends on these companies, it means their risks move together, in good years and bad: one CEO whose time both list as a risk, one lender with a board seat, shared products, and now two board committees studying a combination. On top of that, SpaceX now gets half its revenue from two customers, and its fast-growing AI cloud contracts let either side leave with 90 days' notice.
 
 **If you depend on more than one Musk company, assess them as one connected group, not several independent suppliers. Then ask whether your own organization decides which risks to keep and which to pass on, as deliberately as this family does.**
 
@@ -59,7 +59,7 @@ Boards don't need a view on Elon Musk or the companies' share prices. The family
 
 ## 2. How the family manages risk
 
-Most companies handle big risks the textbook way: buy insurance, spread suppliers, borrow from banks. Musk's companies mostly do something else. They keep risk inside the family and move it among themselves. They don't hide it, either. Both public companies describe their approach under the same heading, word for word: "Our insurance coverage strategy may not be adequate to protect us from all business risks." The word they chose is *strategy*.
+The textbook way to handle big risks is to buy insurance, spread suppliers and borrow from banks. Musk's companies mostly do something else. They keep risk inside the family and move it among themselves. They don't hide it, either. Both public companies describe their approach under the same heading, word for word: "Our insurance coverage strategy may not be adequate to protect us from all business risks." The word they chose is *strategy*.
 
 Read the filings together and four moves show up again and again.
 
@@ -67,7 +67,7 @@ Read the filings together and four moves show up again and again.
 
 **Move 2: Share it.** Each company takes a piece of the others' risks, and of their upside:
 - **Tesla as investor.** Tesla agreed in January 2026 to invest $2.0 billion in xAI. After the merger, it holds SpaceX shares worth $2.9 billion at September 30.
-- **Tesla as supplier.** SpaceX bought $480 million of Tesla Megapack batteries for its data centers in the first nine months of 2026 (on SpaceX's books), and owed Tesla $729 million at quarter end (on Tesla's). Tesla's update letter says storage demand is "increasingly aligned with SI infrastructure demand."
+- **Tesla as supplier.** SpaceX bought $480 million of Tesla Megapack batteries for its data centers in the first nine months of 2026 (on SpaceX's books), and Tesla's books show $729 million receivable from SpaceX at quarter end, much of it billed ahead for Megapacks not yet delivered. Tesla's update letter says storage demand is "increasingly aligned with SI infrastructure demand."
 - **SpaceX as a feature inside Tesla.** Grok runs in Tesla's Cybercab robotaxi, with "access to Grok Bot and Connectors, which allows users to manage their inbox, calendars, files, chats and tasks." Tesla gets an AI assistant; SpaceX gets riders.
 - **A joint bet on chips.** Tesla told shareholders that "our partnership with SpaceX aims to build the largest chip fab ever." SpaceX's prospectus says financial terms, intellectual property rights and the term of the collaboration are not finalized.
 
@@ -229,7 +229,7 @@ The wording on financing also changed. In August, SpaceX said that if its data c
 SpaceX's AI legal exposure has grown since the prospectus:
 - **Grok image cases.** Multiple lawsuits since January 2026 allege Grok's image features enabled nonconsensual explicit images, and a motion asks to consolidate them in one federal court. Virginia's attorney general sent a notice of violation in October.
 - **EU fine.** The European Commission fined X, its parent companies and Musk €120 million under the Digital Services Act. They are appealing.
-- **The data centers.** A Clean Air Act suit challenges the gas turbines powering COLOSSUS II; the US government has moved to intervene to dismiss it. Mississippi regulators are seeking up to about $6.1 million in stormwater penalties. A Memphis contractor claims about $569 million in liens for unpaid work, in a dispute SpaceX's AI companies started.
+- **The data centers.** A Clean Air Act suit challenges the gas turbines powering COLOSSUS II; the U.S. government has moved to intervene to dismiss it. Mississippi regulators are seeking up to about $6.1 million in stormwater penalties. A Memphis contractor claims about $569 million in liens for unpaid work, in a dispute SpaceX's AI companies started.
 - SpaceX has set aside $350 million for litigation losses it considers probable; it gives no estimate for the Grok cases.
 
 **Tesla's** filings list product-liability, securities and consumer suits over driver assistance and Robotaxi, and information requests from regulators. They name no specific regulatory investigation.
@@ -271,7 +271,7 @@ None of this means avoiding these companies. Their products lead in several mark
 
 The two companies file separately. Their risks don't stay separate. The best use of these filings is to make sure your own risk register doesn't treat them as strangers. The bigger lesson is the design itself: a deliberate choice about which risks to keep and which to pass on. Every organization can make that choice.
 
-**Coming next:** NVIDIA, the chip supplier behind most of this capacity, including SpaceX's 325,000 GPUs.
+**Coming next:** the chip family. NVIDIA, Intel, Broadcom, AMD and TSMC, the suppliers behind most of this capacity, including SpaceX's 325,000 NVIDIA GPUs.
 
 ---
 
@@ -308,7 +308,7 @@ What we found: a family of companies that manages risk by design. It keeps risk 
 → Keep it: both companies use the identical heading, "Our insurance coverage strategy may not be adequate."
 → Build it in-house: about 80% of Starship is made in-house, 81 of 110 Falcon launches this year carried SpaceX's own payloads, and the planned chip fab would make chips for Tesla's Optimus robots and for computers in orbit.
 
-It works for the family. For everyone who depends on them, it means the risks move together, in good years and bad. And two customers now make up 51% of SpaceX's revenue, on contracts either side can end with 90 days' notice.
+It works for the family. For everyone who depends on them, it means the risks move together, in good years and bad. And two customers now make up 51% of SpaceX's revenue, while its AI cloud contracts let either side leave with 90 days' notice.
 
 Not investment advice, and not a verdict on whether these companies are riskier or safer to work with. Two takeaways: if you depend on more than one Musk company, assess them as one connected group. And ask whether your own organization decides which risks to keep, or just defaults.
 
