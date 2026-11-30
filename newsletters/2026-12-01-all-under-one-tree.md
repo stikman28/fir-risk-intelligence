@@ -321,11 +321,19 @@ The question for every board: is our risk strategy a set of deliberate choices a
 
 A tunnel company raised $3.2B. A rocket company booked a $561M gain.
 
-Musk's companies don't buy much insurance. They keep risk in the family: pooled, shared, financed by a director's firm, self-insured. Both filings even call it a "strategy."
+We read Tesla's and SpaceX's SEC filings side by side. Musk's companies manage risk as one family:
 
-We read how it works, and what it teaches about risk strategy.
+→ Pool it: xAI and X now sit inside SpaceX, with the rockets and Starlink
+→ Share it: Tesla holds $2.9B of SpaceX stock and sells it Megapacks; Grok rides in Tesla's Cybercab
+→ Finance it inside: a SpaceX director's firm holds $12.9B, about a third of SpaceX's debt
+→ Keep it: both carry less insurance than many companies, and call it a "strategy"
+→ Concentrate it: two customers = 51% of SpaceX revenue; its AI cloud contracts end on 90 days' notice
 
-Full edition → FIR Risk Tuesday E99
+Use more than one Musk company? Assess them as one group.
+
+Board question: do you keep, share and transfer risk by choice, or by default?
+
+FIR Risk Tuesday E99
 
 #ThirdPartyRisk #AIRisk
 
