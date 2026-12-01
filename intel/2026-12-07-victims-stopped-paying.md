@@ -1,7 +1,7 @@
 # FIR Risk INTEL-68 — Victims Stopped Paying. Now Ransomware Targets Recovery.
 
 **Type:** `TREND`
-**Date:** December 6, 2026
+**Date:** December 7, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 04 "Recovery time sets the bill." (Mandiant M-Trends 2026, Verizon DBIR 2026, Intel 471 2026 Outlook)
 
 ---
@@ -96,7 +96,7 @@ Full INTEL → FIR Risk INTEL-68
 ## SOURCE DATA
 
 **Editorial Frame:**
-SIGNALS INTEL series, Signal 04, INTEL 1 of 3: what changed this year and why it is a signal. Distinct from INTEL-17 (extortion ecosystem turmoil), INTEL-28 (refusal curve, leak-site bluff) and INTEL-33 (Securing Nations loss curve). New here: Mandiant's 2026 special report on recovery denial and its backup cases. Dates shifted by Bruce 11/30 to keep Tue 12/8 open for E100.
+SIGNALS INTEL series, Signal 04, INTEL 1 of 3: what changed this year and why it is a signal. Distinct from INTEL-17 (extortion ecosystem turmoil), INTEL-28 (refusal curve, leak-site bluff) and INTEL-33 (Securing Nations loss curve). New here: Mandiant's 2026 special report on recovery denial and its backup cases. Bruce 11/30: INTELs post on work days only, so INTEL-68 moved Sun 12/6 → Mon 12/7.
 
 **Fact-Check Notes (verified Nov 30, 2026 against SIGNALS source texts; page = printed page):**
 - DBIR 2026 p11: "69% of ransomware victims didn't pay"; "from 65% in 2024 to 69%".
