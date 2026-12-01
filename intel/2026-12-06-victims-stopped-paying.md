@@ -1,4 +1,4 @@
-# FIR Risk INTEL-68 — They Go After the Way Back
+# FIR Risk INTEL-68 — Victims Stopped Paying. Now Ransomware Targets Recovery.
 
 **Type:** `TREND`
 **Date:** December 6, 2026
@@ -64,7 +64,7 @@ This is why Signal 04 is a signal this year. Paying is no longer the main decisi
 ## LINKEDIN POST
 
 ```
-They go after the way back.
+Victims stopped paying. Now ransomware targets recovery.
 
 Most ransomware victims now refuse to pay: 69% in Verizon's latest data. The attacks haven't stopped. Intel 471 counted data-extortion events up about 63% in 2025.
 

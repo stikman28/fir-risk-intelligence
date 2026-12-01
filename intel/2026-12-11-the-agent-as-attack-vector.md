@@ -1,4 +1,4 @@
-# FIR Risk INTEL-70 — The Agent With Delete Rights
+# FIR Risk INTEL-70 — The AI Agent as Attack Vector: Delete Rights in the Wrong Hands
 
 **Type:** `TECHNIQUE`
 **Date:** December 11, 2026
@@ -63,7 +63,7 @@ INTEL-68 showed backups as the attacker's last target and INTEL-69 showed identi
 ## LINKEDIN POST
 
 ```
-The agent with delete rights.
+The AI agent as attack vector: delete rights in the wrong hands.
 
 Mandiant: ransomware crews now turn "an organization's own administrative tooling and trusted security controls into primary attack vectors," pushing ransomware through the company's own management tools.
 

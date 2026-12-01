@@ -1,4 +1,4 @@
-# FIR Risk INTEL-69 — The Reset Button Is Theirs
+# FIR Risk INTEL-69 — When Attackers Own Your Identity System, Recovery Takes Weeks
 
 **Type:** `TECHNIQUE`
 **Date:** December 9, 2026
@@ -54,7 +54,7 @@ A recovery plan that assumes the team can log in, send email and reset accounts 
 - [FIR SIGNALS 2026](/reports/signals-2026/) — Signal 04, plus the MITRE ATT&CK appendix in the PDF
 - [Mandiant M-Trends 2026](https://cloud.google.com/security/resources/m-trends) — Primary source ("Ransomware is Now a Resilience Problem")
 - [FIR Risk INTEL-33 — The Cost of Week Two](/intel/intel-33-the-cost-of-week-two/) — why a second week down costs so much more
-- [FIR Risk INTEL-68 — They Go After the Way Back](/intel/intel-68-they-go-after-the-way-back/) — backups as the attacker's last target
+- [FIR Risk INTEL-68 — Victims Stopped Paying. Now Ransomware Targets Recovery.](/intel/intel-68-victims-stopped-paying/) — backups as the attacker's last target
 
 ---
 
@@ -65,7 +65,7 @@ A recovery plan that assumes the team can log in, send email and reset accounts 
 ## LINKEDIN POST
 
 ```
-The reset button is theirs.
+When attackers own your identity system, recovery takes weeks.
 
 When attackers take over your identity system, you can't just reset passwords. Mandiant: the attacker "possesses the cryptographic keys necessary to complete the reset."
 
