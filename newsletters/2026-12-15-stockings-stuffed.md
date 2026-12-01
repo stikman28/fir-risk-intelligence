@@ -341,7 +341,7 @@ FIR Risk Tuesday E100
 ## SOURCE DATA
 
 **Editorial Frame:**
-Bruce 11/30: E100 = chip family edition (NVIDIA, Intel, Broadcom, AMD, TSMC), holiday theme; "Maybe the Stockings are stuffed full of all the chips these companies produce?" Milestone: 100th edition, touted in E99's Coming Next. Bruce 11/30: check who bought Anthropic IPO shares for interconnected relationships (→ section 4). Bruce 11/30: HOLD E100 until NVIDIA files its Q3 10-Q; draft from the earnings release, press releases and prior 10-Qs meanwhile. Bruce 11/30: key-person risk and succession planning are a big deal; "i don't want to dwell on the DRAMA of this event, just the facts that succession planning and Board governance are key risks to any organization" (→ section 10, board sentence, actions 1–2). Holiday theme carried lightly: title, standfirst and "What's in each stocking" table; no holiday statistics claimed. Hero image: stockings with stitched company names, no logos.
+Bruce 11/30: E100 = chip family edition (NVIDIA, Intel, Broadcom, AMD, TSMC), holiday theme; "Maybe the Stockings are stuffed full of all the chips these companies produce?" Milestone: 100th edition, touted in E99's Coming Next. Bruce 11/30: check who bought Anthropic IPO shares for interconnected relationships (→ section 4). Bruce 11/30: HOLD E100 until NVIDIA files its Q3 10-Q; draft from the earnings release, press releases and prior 10-Qs meanwhile. Bruce 11/30: key-person risk and succession planning are a big deal; "i don't want to dwell on the DRAMA of this event, just the facts that succession planning and Board governance are key risks to any organization" (→ section 10, board sentence, actions 1–2). Holiday theme carried lightly: title, standfirst and "What's in each stocking" table; no holiday statistics claimed. Hero image `images/e100-stockings-stuffed.jpg` from Bruce (v2, 11/30): logos allowed on this image (Bruce 11/30), risk tags removed as noise.
 Frame as E97/E99: what changed in disclosed risk and what it means for the reader's risk register; not investment commentary. Customers never named unless the filing names them. Meta not listed in any trend list (AMD's warrant holders described as "two AI customers"; only OpenAI named, as in AMD's earlier filings). Anthropic content: disclosure line in section 4, LinkedIn and X; Bruce's double-check required.
 Deliberately excluded: share-price moves (press figures conflict; Bruce's "40% in a week" not supported: press 11/12–13 shows ~11% for the week, ~29% over six weeks); any personal reason for the resignation (not in any filing).
 
@@ -369,4 +369,4 @@ Deliberately excluded: share-price moves (press figures conflict; Bruce's "40% i
 - Page numbers for the NVIDIA 10-K succession sentence and the four proxies.
 - Spot-check TSMC 20-F pages.
 - Broadcom FY26 10-K if filed before publish (expected mid/late December).
-- Hero image; Bruce's Anthropic double-check; publish date.
+- Bruce's Anthropic double-check; publish date.
