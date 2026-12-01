@@ -5,11 +5,13 @@
 **Sources:** NVIDIA Corporation Form 10-K (fiscal 2026 and 2025), Forms 10-Q (Q2 FY27, Q2 and Q3 FY26), current reports (8-K) and Q3 FY27 earnings release, CFO commentary and supplemental information, proxy statement (May 12, 2026); Intel Corporation Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), proxy statement (March 23, 2026); Broadcom Inc. Form 10-K (fiscal 2025 and 2024), Form 10-Q (Q3 FY26), current reports (8-K), proxy statement (March 2, 2026); Advanced Micro Devices, Inc. Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), current reports (8-K), Form S-3ASR (November 23, 2026), proxy statement (March 27, 2026); Taiwan Semiconductor Manufacturing Company Limited Form 20-F (2025 and 2024) and Forms 6-K (2026); Anthropic, PBC final prospectus (424B4, November 19, 2026) and Form 8-K (November 25, 2026) · threading: E97 (The Capacity Race), E99 (All Under One Tree)
 **Analysis:** FIR Risk Advisory, from SEC filings retrieved from EDGAR
 
-<!-- DRAFT v1 (11/30). [10-Q] markers = check or update when NVIDIA's Q3 FY27 10-Q is filed. Hero image to come (stockings with stitched names, no logos). -->
+<!-- DRAFT v1 (11/30). [10-Q] markers = check or update when NVIDIA's Q3 FY27 10-Q is filed. Hero image v2 from Bruce 11/30: logos allowed, tags removed. -->
 
 ---
 
 # FIR Risk E100 — Stockings Stuffed: How the Chip Family Shares Its Risk
+
+![FIR Risk E100 - Stockings Stuffed](images/e100-stockings-stuffed.jpg)
 
 FIR Risk Advisory | Enterprise Risk Intelligence
 
