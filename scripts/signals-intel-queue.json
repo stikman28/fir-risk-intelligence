@@ -116,5 +116,35 @@
         "platform": "x",
         "file": "intel/2026-12-04-the-review-cant-stop-at-onboarding.md",
         "at": "2026-12-04 06:50"
+    },
+    {
+        "platform": "linkedin",
+        "file": "intel/2026-12-07-victims-stopped-paying.md",
+        "at": "2026-12-07 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-07-victims-stopped-paying.md",
+        "at": "2026-12-07 06:50"
+    },
+    {
+        "platform": "linkedin",
+        "file": "intel/2026-12-09-when-attackers-own-identity.md",
+        "at": "2026-12-09 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-09-when-attackers-own-identity.md",
+        "at": "2026-12-09 06:50"
+    },
+    {
+        "platform": "linkedin",
+        "file": "intel/2026-12-11-the-agent-as-attack-vector.md",
+        "at": "2026-12-11 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-11-the-agent-as-attack-vector.md",
+        "at": "2026-12-11 06:50"
     }
 ]
