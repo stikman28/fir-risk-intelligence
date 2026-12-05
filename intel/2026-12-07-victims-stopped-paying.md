@@ -4,6 +4,8 @@
 **Date:** December 7, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 04 "Recovery time sets the bill." (Mandiant M-Trends 2026, Verizon DBIR 2026, Intel 471 2026 Outlook)
 
+![FIR Risk INTEL-68 key fact](images/intel-68-victims-stopped-paying.png)
+
 ---
 
 ## The INTEL
@@ -90,6 +92,19 @@ Test a restore that assumes the attacker controls your backup console. Can you s
 Full INTEL → FIR Risk INTEL-68
 
 #Ransomware #CyberResilience
+
+---
+
+## KEY FACT VISUAL
+
+```yaml
+kind: "bars"
+bars:
+  - {label: "A year earlier", value: 65, display: "65%"}
+  - {label: "Latest", value: 69, display: "69%"}
+caption: "Ransomware victims who didn't pay"
+source: "Verizon DBIR 2026"
+```
 
 ---
 

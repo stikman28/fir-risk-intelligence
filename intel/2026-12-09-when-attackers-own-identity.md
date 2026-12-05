@@ -4,6 +4,8 @@
 **Date:** December 9, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 04 "Recovery time sets the bill." (Mandiant M-Trends 2026)
 
+![FIR Risk INTEL-69 key fact](images/intel-69-when-attackers-own-identity.png)
+
 ---
 
 ## The INTEL
@@ -94,6 +96,17 @@ Rehearse an incident without your identity provider and email.
 Full INTEL → FIR Risk INTEL-69
 
 #CyberResilience #IdentitySecurity
+
+---
+
+## KEY FACT VISUAL
+
+```yaml
+kind: "stat"
+value: "Days → weeks"
+caption: "How far recovery stretches when attackers own the identity system"
+source: "Mandiant M-Trends 2026"
+```
 
 ---
 
