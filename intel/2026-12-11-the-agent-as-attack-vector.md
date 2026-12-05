@@ -4,6 +4,8 @@
 **Date:** December 11, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 04 "Recovery time sets the bill." (Mandiant M-Trends 2026, MITRE ATLAS)
 
+![FIR Risk INTEL-70 key fact](images/intel-70-the-agent-as-attack-vector.png)
+
 ---
 
 ## The INTEL
@@ -89,6 +91,17 @@ Check what your AI agents can delete. Require human approval for anything touchi
 Full INTEL → FIR Risk INTEL-70
 
 #AISecurity #AgenticAI
+
+---
+
+## KEY FACT VISUAL
+
+```yaml
+kind: "stat"
+value: "8 days"
+caption: "A release carrying code to start a data-deleting AI agent stayed out before Amazon withdrew it"
+source: "MITRE ATLAS, case study AML.CS0047"
+```
 
 ---
 

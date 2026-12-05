@@ -4,7 +4,7 @@
 **Date:** [Month Day, Year]  
 **Platform Source:** [CISA KEV | MITRE ATT&CK | CWE | CAPEC | SEC Filings | RSS Intelligence | Agent Discovery]
 
-![FIR Risk INTEL](images/[filename].png)
+![FIR Risk INTEL-N key fact](images/intel-N-[slug].png)
 
 ---
 
@@ -53,6 +53,20 @@
 
 ```
 [Ready-to-post LinkedIn content — 150-250 words, no tables, hook + insight + CTA]
+```
+
+---
+
+## KEY FACT VISUAL
+
+One objective, verifiable fact from this INTEL, drawn as a small graphic for the firrisk.ai card and the social posts.
+Take the figure or list from the text above, never a new one. Run `python scripts/make_intel_visual.py intel/<file>.md` to draw the image.
+
+```yaml
+kind: "stat"            # "stat" (one big number) | "bars" (2-6 rows) | "steps" (2-5 short lines)
+value: "[the number]"
+caption: "[what the number counts]"
+source: "[report name and year]"
 ```
 
 ---
