@@ -149,11 +149,16 @@ def render(page, out_path):
         src = os.path.join(tmp, "visual.html")
         with open(src, "w") as f:
             f.write(page)
-        subprocess.run(
-            [browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={os.path.join(tmp, 'profile')}",
-             "--window-size=1200,675", "--force-device-scale-factor=2", f"--screenshot={out_path}", "file://" + src],
-            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120,
-        )
+        cmd = [browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={os.path.join(tmp, 'profile')}",
+               "--window-size=1200,675", "--force-device-scale-factor=2", f"--screenshot={out_path}", "file://" + src]
+        # A headless browser sometimes hangs on its first start with a new profile: try twice.
+        for attempt in (1, 2):
+            try:
+                subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60)
+                break
+            except subprocess.TimeoutExpired:
+                if attempt == 2:
+                    sys.exit("The browser did not finish drawing the image; run the command again")
     if not os.path.exists(out_path):
         sys.exit("The browser did not write the image")
 
