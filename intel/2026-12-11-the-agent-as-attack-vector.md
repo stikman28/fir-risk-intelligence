@@ -1,10 +1,10 @@
-# FIR Risk INTEL-70 — The AI Agent as Attack Vector: Delete Rights in the Wrong Hands
+# FIR Risk INTEL-71 — The AI Agent as Attack Vector: Delete Rights in the Wrong Hands
 
 **Type:** `TECHNIQUE`
 **Date:** December 11, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 04 "Recovery time sets the bill." (Mandiant M-Trends 2026, MITRE ATLAS)
 
-![FIR Risk INTEL-70 key fact](images/intel-70-the-agent-as-attack-vector.png)
+![FIR Risk INTEL-71 key fact](images/intel-71-the-agent-as-attack-vector.png)
 
 ---
 
@@ -77,7 +77,7 @@ An agent acts with the permissions you give it. If it can delete backups, so can
 
 The action: check what your AI agents can delete. No agent should be able to delete backups or cloud resources unless a person approves the action first.
 
-FIR Risk INTEL-70 · SIGNALS 2026, Signal 04
+FIR Risk INTEL-71 · SIGNALS 2026, Signal 04
 
 #AISecurity #AgenticAI #Ransomware #CISO #RiskManagement
 ```
@@ -88,7 +88,7 @@ MITRE's AI attack catalog now includes data destruction through an AI agent's ow
 
 Check what your AI agents can delete. Require human approval for anything touching backups.
 
-Full INTEL → FIR Risk INTEL-70
+Full INTEL → FIR Risk INTEL-71
 
 #AISecurity #AgenticAI
 
@@ -108,7 +108,7 @@ source: "MITRE ATLAS, case study AML.CS0047"
 ## SOURCE DATA
 
 **Editorial Frame:**
-SIGNALS INTEL series, Signal 04, INTEL 3 of 3, the AI side (Bruce 11/16: ATLAS shows how the signals relate to AI attacks). Ties Mandiant's "administrative fabric" finding to ATLAS's agent data-destruction technique. ATLAS case CS0046 (a demonstration against an Anthropic product) deliberately NOT used: CS0047 is a real-world shipped case and avoids the Anthropic disclosure rule. Distinct from INTEL-54 (suppliers' agent disclosures) and INTEL-67 (rug pull / vendor reviews).
+Renumbered from INTEL-70 to INTEL-71 on 12/8 (Bruce: INTEL numbers stay in date order; INTEL-70 is now the 12/10 merger piece). SIGNALS INTEL series, Signal 04, INTEL 3 of 3, the AI side (Bruce 11/16: ATLAS shows how the signals relate to AI attacks). Ties Mandiant's "administrative fabric" finding to ATLAS's agent data-destruction technique. ATLAS case CS0046 (a demonstration against an Anthropic product) deliberately NOT used: CS0047 is a real-world shipped case and avoids the Anthropic disclosure rule. Distinct from INTEL-54 (suppliers' agent disclosures) and INTEL-67 (rug pull / vendor reviews).
 
 **Fact-Check Notes (verified Nov 30, 2026; page = printed page):**
 - M-Trends 2026 p61 ("Attackers Weaponize the Administrative Fabric"): "In 2025, Mandiant investigated multiple breaches in which threat actors used "Living Off the Land" techniques, turning an organization's own administrative tooling and trusted security controls into primary attack vectors."

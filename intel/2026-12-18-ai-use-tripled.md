@@ -1,10 +1,10 @@
-# FIR Risk INTEL-71 — AI Use at Work Tripled. Two in Three Sign In With a Personal Account.
+# FIR Risk INTEL-74 — AI Use at Work Tripled. Two in Three Sign In With a Personal Account.
 
 **Type:** `TREND`
-**Date:** December 14, 2026
+**Date:** December 18, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 05 "Your own AI is the risk you control." (Verizon DBIR 2026)
 
-![FIR Risk INTEL-71 key fact](images/intel-71-ai-use-tripled.png)
+![FIR Risk INTEL-74 key fact](images/intel-74-ai-use-tripled.png)
 
 ---
 
@@ -44,7 +44,7 @@ This is the first half of the SIGNALS board question for Signal 05: "Which AI to
 ## MITRE ATT&CK
 
 - **Not technique-specific.** This INTEL is about employees' own use of AI, not an attack. Verizon classes it as a non-malicious insider action.
-- For the attack side of Signal 05, see the MITRE ATT&CK and ATLAS appendix in SIGNALS 2026 and [INTEL-73](/intel/intel-73-prompt-injection-wont-be-solved/).
+- For the attack side of Signal 05, see the MITRE ATT&CK and ATLAS appendix in SIGNALS 2026 and [INTEL-76](/intel/intel-76-prompt-injection-wont-be-solved/).
 
 ---
 
@@ -80,7 +80,7 @@ Nobody here is attacking the company. People use AI because it helps them work. 
 
 The action: give employees an approved AI tool they sign in to with a company account. Then measure how much AI use on company devices still runs on personal accounts, and report that number until it falls.
 
-FIR Risk INTEL-71 · SIGNALS 2026, Signal 05
+FIR Risk INTEL-74 · SIGNALS 2026, Signal 05
 
 #AIGovernance #ShadowAI #DataSecurity #CISO #RiskManagement
 ```
@@ -91,7 +91,7 @@ AI use at work tripled in a year: 45% of employees, up from 15%. Two in three AI
 
 Give people an approved tool on a company account, then track personal-account use until it falls.
 
-Full INTEL → FIR Risk INTEL-71
+Full INTEL → FIR Risk INTEL-74
 
 #AIGovernance #ShadowAI
 
@@ -113,7 +113,7 @@ source: "Verizon DBIR 2026"
 ## SOURCE DATA
 
 **Editorial Frame:**
-SIGNALS INTEL series, Signal 05, INTEL 1 of 3: prevalence. The DBIR 45% / 67% figures were held back from Signal 03 for this slot (11/20). Distinct from INTEL-26 (motive: convenience, fourfold rise, source code) and INTEL-41 (fake extensions, Microsoft data): this one is about whose account the use runs on. No assertion about what organizations do or don't do beyond Verizon's data.
+Renumbered and rescheduled 12/8 (Bruce: INTEL numbers stay in date order; the three E99 INTELs go first). SIGNALS INTEL series, Signal 05, INTEL 1 of 3: prevalence. The DBIR 45% / 67% figures were held back from Signal 03 for this slot (11/20). Distinct from INTEL-26 (motive: convenience, fourfold rise, source code) and INTEL-41 (fake extensions, Microsoft data): this one is about whose account the use runs on. No assertion about what organizations do or don't do beyond Verizon's data.
 
 **Fact-Check Notes (verified Dec 4, 2026 against reports/signals-2026/src/dbir2026.txt; page = PDF page):**
 - DBIR 2026 p13: "67% percent of users are using non-corporate accounts on their corporate devices to access AI services, a slight decrease from the previous year. However, 45% of employees are now considered regular users of AI (authorized or not) on their corporate devices, up from 15% in the previous year. Shadow AI is now the third most common non-malicious insider action detected in our data loss prevention (DLP) dataset in 2025, a fourfold increase in percentage from the previous year." Same page: "The most common type submitted to external GenAI models was source code, followed by images and other types of structured data. In 3.2% of DLP policy violations, we even found research and technical documentation being uploaded".
