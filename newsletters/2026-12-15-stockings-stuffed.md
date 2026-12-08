@@ -5,7 +5,7 @@
 **Sources:** NVIDIA Corporation Form 10-K (fiscal 2026 and 2025), Forms 10-Q (Q2 FY27, Q2 and Q3 FY26), current reports (8-K) and Q3 FY27 earnings release, CFO commentary and supplemental information, proxy statement (May 12, 2026); Intel Corporation Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), proxy statement (March 23, 2026); Broadcom Inc. Form 10-K (fiscal 2025 and 2024), Form 10-Q (Q3 FY26), current reports (8-K), proxy statement (March 2, 2026); Advanced Micro Devices, Inc. Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), current reports (8-K), Form S-3ASR (November 23, 2026), proxy statement (March 27, 2026); Taiwan Semiconductor Manufacturing Company Limited Form 20-F (2025 and 2024) and Forms 6-K (2026); Anthropic, PBC final prospectus (424B4, November 19, 2026) and Form 8-K (November 25, 2026) · threading: E97 (The Capacity Race), E99 (All Under One Tree)
 **Analysis:** FIR Risk Advisory, from SEC filings retrieved from EDGAR
 
-<!-- DRAFT v1 (11/30). [10-Q] markers = check or update when NVIDIA's Q3 FY27 10-Q is filed. Hero image v3 from Bruce 11/30: logos allowed, tags removed, NVIDIA card reads GPU. -->
+<!-- DRAFT v2 (12/8): NVIDIA late-filing notice (Form 12b-25, filed 12/4) added to sections 1 and 10, action 7, Learn More and Source Data. DRAFT v1 (11/30). [10-Q] markers = check or update when NVIDIA's Q3 FY27 10-Q is filed. Hero image v3 from Bruce 11/30: logos allowed, tags removed, NVIDIA card reads GPU. -->
 
 ---
 
@@ -56,7 +56,7 @@ Boards don't need a view on chip stocks or on any one CEO. The chip family's fil
 ## 1. How we read the filings
 
 - **Same method as E97 and E99.** For each company we compared its latest annual risk factors with the year before, sentence by sentence, then read every quarterly report and current report since. TSMC is a foreign filer, so its baseline is its annual report on Form 20-F, plus its current reports on Form 6-K.
-- **One filing is late.** NVIDIA reported its third-quarter results on November 17 but had not filed the quarterly report (Form 10-Q) that goes with them. Its CFO commentary says: "We plan to file our 10-Q in the coming weeks." In every quarter since at least 2024, NVIDIA filed the 10-Q on the same day as its results. We use the results release, the CFO commentary and the second-quarter 10-Q, and say where the third-quarter report may change the picture. [10-Q: update this paragraph once filed.]
+- **One filing is late.** NVIDIA reported its third-quarter results on November 17 but had not filed the quarterly report (Form 10-Q) that goes with them. Its CFO commentary says: "We plan to file our 10-Q in the coming weeks." In every quarter since at least 2024, NVIDIA filed the 10-Q on the same day as its results. On December 4 it filed a notice of late filing (Form 12b-25) instead. The notice says NVIDIA has identified material weaknesses in its internal control over financial reporting, and that it "intends to file its Form 10-Q within the extension period" (section 10). We use the results release, the CFO commentary, the notice and the second-quarter 10-Q, and say where the third-quarter report may change the picture. [10-Q: update this paragraph once filed.]
 - **Proxy statements this time.** For the governance section we also read each company's 2026 proxy statement, where boards describe how they oversee the company. TSMC files no proxy; we used the governance sections of its 20-F.
 - **We report what the filings say.** None of the five names its largest customers, and we don't guess. Where a filing names a counterparty, so do we.
 
@@ -215,6 +215,19 @@ We report the facts here, not the story. The lesson applies to any organization.
 - **November 17.** The third-quarter results added a new forward-looking risk: "NVIDIA's ability to successfully transition NVIDIA's leadership, identify and integrate a new chief executive officer." The 10-Q was not filed with the results, for the first time in at least two years.
 - **November 22.** The board "reinstated Jen-Hsun Huang," saying it "was satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA," and that it had "received input from senior levels of the United States government." An investigation by independent directors into "recent reporting that Mr. Huang has been the target of a foreign intelligence effort" will "proceed to conclusion." The board formed a new National Security and Export Control Committee and began a search for a Chief Compliance Officer.
 
+- **December 4.** NVIDIA filed a notice that its 10-Q would be late. The notice gives an earlier start date and a wider scope for the investigation, and reports control failures (next).
+
+**What the late-filing notice says.** A company that can't file a quarterly report on time must tell the SEC why. NVIDIA's reasons, in its words:
+
+- **The investigation began before the resignation.** "On November 8, 2026, following media reports, the Board of Directors of NVIDIA, or the Board, commenced an independent investigation" of Huang's "relationship with a former executive of Megaspeed International Pte. Ltd. and whether such relationship resulted in any violation of U.S. law or its policies, including its Code of Conduct and Conflict of Interest Policy." That is three days before the board accepted his resignation. The investigation "is ongoing." It also covers policy violations "related to relationships with NVIDIA employees," a relationship between a former executive vice president and "a former sales leader at Super Micro Computer, Inc.," and "whether there have been violations of export control rules."
+- **Material weaknesses.** NVIDIA "identified material weaknesses in its internal control over financial reporting." The first: it "did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top." The second: "Senior management failed to report their relationships as required by NVIDIA's Code of Conduct and Conflict of Interest Policy."
+- **Information didn't reach the people who needed it.** NVIDIA lacked effective controls to ensure that information about certain relationships reached "the personnel responsible for financial reporting," including "its Disclosure Committee, on a timely basis." It also lacked effective controls over reports made through its Speak Up Hotline: "the outcomes of prior reports involving the former executive officer were not escalated to the appropriate personnel, and NVIDIA's policy did not specify when such matters must be escalated."
+- **Earlier conclusions withdrawn.** On December 3, after discussions with its Audit Committee, NVIDIA determined that management's conclusion that its internal control was effective at January 25, 2026 "should no longer be relied upon." The same applies to its auditor's report on internal control, and to management's conclusions on disclosure controls in the annual report and the first two quarterly reports of this year. NVIDIA says it "has discussed the above matters with PricewaterhouseCoopers LLP."
+- **No misstatement found.** "These material weaknesses did not result in a misstatement of NVIDIA's previously issued historical consolidated financial statements."
+- **Two more reviews.** NVIDIA "is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations," and is reviewing its disclosures "following recent hearings before U.S. Congressional committees."
+
+**Our read:** none of these weaknesses is about a number in the accounts. They are about conduct at the top and about whether information reached the people responsible for disclosure. Internal control starts with the control environment, and NVIDIA's notice says its own was not effective. The investigation is not finished, and the notice warns of "the risk that additional matters may come to light."
+
 **What the filings said before.** NVIDIA's annual report includes a general risk factor: "Failure to ensure effective succession planning, transfer of knowledge, and smooth transitions involving executives and key employees could hinder our strategic planning, execution, and long-term success." It doesn't name Huang, who co-founded the company and had led it for 33 years. (In E99, Tesla and SpaceX each named Elon Musk in a key-person risk factor.)
 
 NVIDIA's 2026 proxy statement doesn't use the word "succession" at all. Its board had no chair: it chose "an independent Lead Director, rather than a chairperson," whose duties include "Presiding over Board meetings when the CEO is not present." It had three board committees.
@@ -231,9 +244,11 @@ NVIDIA's 2026 proxy statement doesn't use the word "succession" at all. Its boar
 
 Two of the five describe a plan for exactly what NVIDIA faced: an unplanned departure.
 
-**What we can and can't say.** A plan can exist without being disclosed, so we can't say NVIDIA had none. We can say that its shareholders were never told of one, that on the day its CEO left the board created a chair role and gave the CFO a second job, and that within 11 days it had reversed course and added a committee for national-security risk.
+**What we can and can't say.** A plan can exist without being disclosed, so we can't say NVIDIA had none. We can say that its shareholders were never told of one, that on the day its CEO left the board created a chair role and gave the CFO a second job, and that within 11 days it had reversed course and added a committee for national-security risk. We can also say, because NVIDIA now says it, that its control environment was not effective and that hotline reports about an executive officer were not escalated.
 
 **What it means for any organization.** Key-person risk is usually written in general terms, and succession planning is often treated as a human-resources matter. NVIDIA's November shows both are governance risks. The questions are the same for a small firm and a global one: if the leader left tonight, who is in charge tomorrow, who on the board owns that decision, and which of the leader's relationships and responsibilities would go with them? The same questions apply to your critical suppliers.
+
+The late-filing notice adds two questions that any board can ask. Do reports about senior executives made through our hotline reach the audit committee, and does our policy say when they must? Do our conflict-of-interest disclosures reach the people who prepare our financial statements and public disclosures?
 
 ---
 
@@ -267,7 +282,7 @@ None of this argues against using AI or cloud services built on these chips. Alm
 
 **Future: watch the signals**
 
-7. **Watch three things.** NVIDIA's third-quarter 10-Q (new risk factors, the China shipments and the leadership investigation), whether any chip-family guarantee is ever called, and Intel's 14A customer decision.
+7. **Watch three things.** NVIDIA's third-quarter 10-Q (new risk factors, the China and Taiwan shipments, the material weaknesses and its plan to fix them, and the outcome of the board's investigation), whether any chip-family guarantee is ever called, and Intel's 14A customer decision.
 
 The five companies file separately. Their risks are now joined: by one foundry, by shared customers, by guarantees and by shares. Your risk register should treat them that way. And the most useful lesson of their year has nothing to do with chips: decide who leads before you need to.
 
@@ -280,6 +295,7 @@ The five companies file separately. Their risks are now joined: by one foundry, 
 - [NVIDIA Q3 FY27 CFO commentary (8-K, November 17, 2026)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm)
 - [NVIDIA CEO transition release (8-K, November 12, 2026)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm)
 - [NVIDIA CEO reinstatement release (8-K, November 23, 2026)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm)
+- [NVIDIA notification of late filing (Form 12b-25, December 4, 2026)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
 - [Intel Form 10-K, fiscal year 2025](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 - [Broadcom Form 10-Q, quarter ended August 2, 2026](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm)
 - [AMD Form 10-Q, quarter ended September 26, 2026](https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm)
@@ -307,7 +323,7 @@ We read the SEC filings of NVIDIA, Intel, Broadcom, AMD and TSMC side by side. T
 → Shares: four of the five bought into Anthropic's IPO. NVIDIA $10B, AMD $2.5B, Broadcom $1B, TSMC $500M.
 → Commitments: NVIDIA $518B, Broadcom $126.8B (up from $132M), AMD $48.8B. Four of five name a memory shortage.
 → One workshop: AMD relies on TSMC for all of its most advanced chips, Broadcom for about 95% of its wafers. TSMC's top 10 customers are 78% of its revenue. It names none.
-→ Leadership: NVIDIA's CEO left and returned in 11 days. Broadcom and Intel describe contingency plans for an unplanned CEO departure. NVIDIA's proxy statement doesn't mention succession.
+→ Leadership: NVIDIA's CEO left and returned in 11 days. Broadcom and Intel describe contingency plans for an unplanned CEO departure. NVIDIA's proxy statement doesn't mention succession. Its December 4 late-filing notice reports material weaknesses in internal control: "senior management failed to set an appropriate tone at the top."
 
 Not investment advice. The takeaway: your AI and cloud providers depend on this family, and its risk is now shared in both directions. Ask your providers what their suppliers depend on.
 
@@ -349,6 +365,7 @@ Deliberately excluded: share-price moves (press figures conflict; Bruce's "40% i
 
 **Fact-Check Notes (page = printed page; files in reports/chips-2026q4/):**
 - NVIDIA 10-Q not filed: CFO commentary 8-K 11/17 Ex.99.2 L43 "We plan to file our 10-Q in the coming weeks." EDGAR submissions checked 11/30: every 10-Q/10-K since 2024 filed the same day as the 2.02 8-K. Q3 FY27 quarter ended 10/25/2026.
+- NVIDIA late-filing notice (added 12/8): Form 12b-25 (NT 10-Q) filed 12/4/2026, accession 0001045810-26-000095, for the period ended October 25, 2026; file reports/chips-2026q4/filings/nvda-nt10q-2026-12-04.htm; read in full 12/4, EDGAR re-checked 12/8 (10-Q still not filed). All section 10 quotes are from Part III of the notice, word for word. The notice box checked says the 10-Q "will be filed on or before the fifth calendar day following the prescribed due date"; we do not state a due date. "Three days before" = November 8 (investigation commenced) to November 11 (resignation accepted, 8-K of 11/12). The notice names the former executive vice president (Ajay K. Puri, Worldwide Field Operations); our text does not, as he is not needed for the point. The notice does NOT say PwC required the disclosure: it says the determination followed "discussions with the Audit Committee of the Board" and that NVIDIA "has discussed the above matters with PricewaterhouseCoopers LLP." Do not attribute the disclosure to PwC. The 11/22 8-K described the investigation as into "recent reporting that Mr. Huang has been the target of a foreign intelligence effort"; the notice describes its scope differently (Megaspeed relationship, policy violations, export controls). We quote both and do not reconcile them. "Control environment" as the first component of internal control = COSO framework (FIR's read, not in the notice).
 - Financing: NVDA 10-K FY26 L459 p.23 "We have not entered into any financing arrangements."; 10-Q Q2 FY27 L1024 p.34 new heading; p.34 buy-back sentence; L474 p.14 "longer payment terms ranging from 90 days up to one year". 8-K 8/17 L36 "$105 billion", ~4.25 GW, tenant "An affiliate of OpenAI Group PBC" (lowercased "an" mid-sentence). Max exposure $118.0B and "To date, we have not made any payments related to our guarantees." CFO commentary L82–90.
 - Broadcom: 10-Q Q3 FY26 L1156 p.36 XPV backstops sentence; ~$29B p.24; 8-K 10/27 Item 2.03 ~$43B "upon the deployment of the AI racks". Additivity not stated.
 - AMD: 10-Q Q3'26 p.59 heading + "we guarantee certain partners data center lease obligations to third parties" + CSP capacity sentence; p.17 $7.7B up to 15 years; p.18 $750M.
@@ -365,7 +382,7 @@ Deliberately excluded: share-price moves (press figures conflict; Bruce's "40% i
 - Cyber: AVGO 10-Q diff n120; NVDA 10-K L415 p.19; AMD 10-Q p.45; TSM 6-K 11/12 (quoted); INTC 10-K p.46.
 
 **To do before publish:**
-- [10-Q] NVIDIA Q3 FY27 10-Q: new risk factors, guarantee and commitment notes, customer concentration, China shipments explanation, OpenAI agreement status, accounting for the $10B Anthropic stake, any disclosure on the leadership investigation.
+- [10-Q] NVIDIA Q3 FY27 10-Q: new risk factors, guarantee and commitment notes, customer concentration, China shipments explanation, OpenAI agreement status, accounting for the $10B Anthropic stake, any disclosure on the leadership investigation; Item 4 controls and procedures (material weaknesses, remediation plan); whether the FY26 10-K is amended; the Taiwan shipments re-evaluation. Section 10 heading "Eleven days" and the hero may need a second look once the 10-Q is in.
 - Page numbers for the NVIDIA 10-K succession sentence and the four proxies.
 - Spot-check TSMC 20-F pages.
 - Broadcom FY26 10-K if filed before publish (expected mid/late December).
