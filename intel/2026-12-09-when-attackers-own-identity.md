@@ -113,7 +113,7 @@ source: "Mandiant M-Trends 2026"
 ## SOURCE DATA
 
 **Editorial Frame:**
-SIGNALS INTEL series, Signal 04, INTEL 2 of 3: the finding from Mandiant's special report that makes recovery time long. Links to INTEL-33 for the cost curve rather than repeating its figures beyond "about ten times". Distinct from INTEL-68 (backups) and INTEL-70 (AI agents).
+SIGNALS INTEL series, Signal 04, INTEL 2 of 3: the finding from Mandiant's special report that makes recovery time long. Links to INTEL-33 for the cost curve rather than repeating its figures beyond "about ten times". Distinct from INTEL-68 (backups) and INTEL-71 (AI agents).
 
 **Fact-Check Notes (verified Nov 30, 2026 against M-Trends 2026 source text; page = printed page):**
 - p61 ("The Identity Core"): "In many of the ransomware incidents which Mandiant investigated in 2025, attackers exploited misconfigured Active Directory (AD) Certificate Services templates to issue certificates and create or impersonate admin accounts. These attacker-controlled accounts weren't subject to multi-factor authentication (MFA)"; "scheduled tasks which forced password changes for privileged administrative accounts. This combination of actions locked defenders out of their own emergency accounts during a crisis."

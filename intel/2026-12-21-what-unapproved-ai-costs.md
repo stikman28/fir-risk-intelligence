@@ -1,16 +1,16 @@
-# FIR Risk INTEL-72 — What Unapproved AI Adds to a Breach: $670,000
+# FIR Risk INTEL-75 — What Unapproved AI Adds to a Breach: $670,000
 
 **Type:** `TREND`
-**Date:** December 16, 2026
+**Date:** December 21, 2026
 **Platform Source:** FIR SIGNALS 2026, Signal 05 "Your own AI is the risk you control." (IBM Cost of a Data Breach 2025)
 
-![FIR Risk INTEL-72 key fact](images/intel-72-what-unapproved-ai-costs.png)
+![FIR Risk INTEL-75 key fact](images/intel-75-what-unapproved-ai-costs.png)
 
 ---
 
 ## The INTEL
 
-**INTEL-71 showed how much AI use runs outside company control. IBM put a price on it: at organizations with high levels of unapproved AI, a breach cost about $670,000 more. One in five breached organizations traced a breach to it.**
+**INTEL-74 showed how much AI use runs outside company control. IBM put a price on it: at organizations with high levels of unapproved AI, a breach cost about $670,000 more. One in five breached organizations traced a breach to it.**
 
 What IBM's Cost of a Data Breach Report 2025 found, from 600 organizations breached between March 2024 and February 2025:
 
@@ -30,7 +30,7 @@ The cost comes from what the company doesn't know. IBM found the data in these i
 
 A policy is only the start. IBM's figures show most breached organizations had no finished policy, and most of those with a policy did not regularly check whether it was followed.
 
-**Our read:** a regular check for unapproved AI is the cheapest control in this picture, because it turns an unknown into a list someone can act on. A caution on the number: it comes from one study of organizations that had already been breached, in the year to February 2025. Verizon's 2026 data ([INTEL-71](/intel/intel-71-ai-use-tripled/)) shows the use has grown sharply since then.
+**Our read:** a regular check for unapproved AI is the cheapest control in this picture, because it turns an unknown into a list someone can act on. A caution on the number: it comes from one study of organizations that had already been breached, in the year to February 2025. Verizon's 2026 data ([INTEL-74](/intel/intel-74-ai-use-tripled/)) shows the use has grown sharply since then.
 
 ---
 
@@ -51,7 +51,7 @@ A policy is only the start. IBM's figures show most breached organizations had n
 
 - [FIR SIGNALS 2026](/reports/signals-2026/) — Signal 05, with the board question and the appendix for security teams
 - [IBM Cost of a Data Breach Report 2025](https://www.ibm.com/reports/data-breach) — Primary source
-- [FIR Risk INTEL-71 — AI Use at Work Tripled](/intel/intel-71-ai-use-tripled/) — How much AI use runs on personal accounts
+- [FIR Risk INTEL-74 — AI Use at Work Tripled](/intel/intel-74-ai-use-tripled/) — How much AI use runs on personal accounts
 - [FIR Risk Tuesday E66 — The AI Oversight Gap](/tuesday/e66-ai-oversight-gap/) — Our full read of the IBM report
 
 ---
@@ -79,7 +79,7 @@ The cost comes from what the company doesn't know. A tool nobody approved is a t
 
 The action: ask when the company last checked for AI tools in use without approval, and what it found. If the answer is never, schedule the first check this quarter and repeat it on a set schedule.
 
-FIR Risk INTEL-72 · SIGNALS 2026, Signal 05
+FIR Risk INTEL-75 · SIGNALS 2026, Signal 05
 
 #AIGovernance #ShadowAI #DataBreach #CISO #RiskManagement
 ```
@@ -90,7 +90,7 @@ IBM: breaches at organizations with high levels of unapproved AI cost about $670
 
 Ask when your company last checked for unapproved AI, and what it found.
 
-Full INTEL → FIR Risk INTEL-72
+Full INTEL → FIR Risk INTEL-75
 
 #AIGovernance #ShadowAI
 
@@ -110,7 +110,7 @@ source: "IBM Cost of a Data Breach Report 2025"
 ## SOURCE DATA
 
 **Editorial Frame:**
-SIGNALS INTEL series, Signal 05, INTEL 2 of 3: cost. Uses the IBM figure SIGNALS cites for Signal 05. IBM's report is the 2025 edition (data to February 2025); the INTEL says so and points to the 2026 Verizon data for growth since. "Unapproved AI" is our plain wording for IBM's "shadow AI" / "unsanctioned AI"; quotes keep IBM's terms.
+Renumbered and rescheduled 12/8 (Bruce: INTEL numbers stay in date order; the three E99 INTELs go first). SIGNALS INTEL series, Signal 05, INTEL 2 of 3: cost. Uses the IBM figure SIGNALS cites for Signal 05. IBM's report is the 2025 edition (data to February 2025); the INTEL says so and points to the 2026 Verizon data for growth since. "Unapproved AI" is our plain wording for IBM's "shadow AI" / "unsanctioned AI"; quotes keep IBM's terms.
 
 **Fact-Check Notes (verified Dec 4, 2026 against reports/signals-2026/src/ibmcodb2025.txt; page = PDF page):**
 - IBM CODB 2025 p3: research "studied 600 organizations impacted by data breaches between March 2024 and February 2025"; "shadow AI—the use of AI without employer approval or oversight"; "97% of AI-related security breaches involved AI systems that lacked proper access controls."

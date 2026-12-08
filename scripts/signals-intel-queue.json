@@ -151,6 +151,16 @@
     },
     {
         "platform": "linkedin",
+        "file": "intel/2026-12-10-the-merger-is-off.md",
+        "at": "2026-12-10 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-10-the-merger-is-off.md",
+        "at": "2026-12-10 06:50"
+    },
+    {
+        "platform": "linkedin",
         "file": "intel/2026-12-11-the-agent-as-attack-vector.md",
         "at": "2026-12-11 06:45"
     },
@@ -161,32 +171,32 @@
     },
     {
         "platform": "linkedin",
-        "file": "intel/2026-12-14-ai-use-tripled.md",
-        "at": "2026-12-14 06:45"
-    },
-    {
-        "platform": "x",
-        "file": "intel/2026-12-14-ai-use-tripled.md",
-        "at": "2026-12-14 06:50"
-    },
-    {
-        "platform": "linkedin",
-        "file": "intel/2026-12-16-what-unapproved-ai-costs.md",
-        "at": "2026-12-16 06:45"
-    },
-    {
-        "platform": "x",
-        "file": "intel/2026-12-16-what-unapproved-ai-costs.md",
-        "at": "2026-12-16 06:50"
-    },
-    {
-        "platform": "linkedin",
-        "file": "intel/2026-12-18-prompt-injection-wont-be-solved.md",
+        "file": "intel/2026-12-18-ai-use-tripled.md",
         "at": "2026-12-18 06:45"
     },
     {
         "platform": "x",
-        "file": "intel/2026-12-18-prompt-injection-wont-be-solved.md",
+        "file": "intel/2026-12-18-ai-use-tripled.md",
         "at": "2026-12-18 06:50"
+    },
+    {
+        "platform": "linkedin",
+        "file": "intel/2026-12-21-what-unapproved-ai-costs.md",
+        "at": "2026-12-21 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-21-what-unapproved-ai-costs.md",
+        "at": "2026-12-21 06:50"
+    },
+    {
+        "platform": "linkedin",
+        "file": "intel/2026-12-23-prompt-injection-wont-be-solved.md",
+        "at": "2026-12-23 06:45"
+    },
+    {
+        "platform": "x",
+        "file": "intel/2026-12-23-prompt-injection-wont-be-solved.md",
+        "at": "2026-12-23 06:50"
     }
 ]

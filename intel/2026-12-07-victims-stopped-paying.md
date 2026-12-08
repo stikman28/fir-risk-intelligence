@@ -45,7 +45,7 @@ This is why Signal 04 is a signal this year. Paying is no longer the main decisi
 
 **MITRE ATLAS** (attacks on AI systems, v2026.11)
 
-- No ATLAS technique covers backup destruction on its own. The AI side of this signal, AI agents that can delete data (AML.T0101), is INTEL-70.
+- No ATLAS technique covers backup destruction on its own. The AI side of this signal, AI agents that can delete data (AML.T0101), is INTEL-71.
 
 ---
 
@@ -121,6 +121,6 @@ SIGNALS INTEL series, Signal 04, INTEL 1 of 3: what changed this year and why it
 - ATT&CK frequencies: M-Trends 2026 appendix p101 (T1486 17.7%, T1490 2.7%, T1485 2.2%). SIGNALS appendix p17 lists T1486, T1657, T1490 and mitigations M1053, M1018, M1028, M1040. T1485 added from the same M-Trends table.
 - "a resilience problem": paraphrase of Mandiant's heading "Ransomware is Now a Resilience Problem" (quoted words are from the heading).
 
-**MITRE ATLAS (v2026.11, released Nov 27, 2026; atlas-data dist/v6/ATLAS-2026.11.yaml, checked Nov 30):** searched techniques and mitigations for backup/recovery; none covers backup destruction directly. AML.T0101 (Data Destruction via AI Agent Tool Invocation) carried to INTEL-70. NOTE: ATLAS moved to a new data format (v6) and calendar versioning; dist/ATLAS.yaml (v5.6.0, used for INTEL-59–67) is now marked deprecated. IDs used earlier in the series (T0049, T0012, T0040, T0109, T0010.005, M0014, M0016, M0019, M0023, M0024) all still exist in 2026.11.
+**MITRE ATLAS (v2026.11, released Nov 27, 2026; atlas-data dist/v6/ATLAS-2026.11.yaml, checked Nov 30):** searched techniques and mitigations for backup/recovery; none covers backup destruction directly. AML.T0101 (Data Destruction via AI Agent Tool Invocation) carried to INTEL-71. NOTE: ATLAS moved to a new data format (v6) and calendar versioning; dist/ATLAS.yaml (v5.6.0, used for INTEL-59–67) is now marked deprecated. IDs used earlier in the series (T0049, T0012, T0040, T0109, T0010.005, M0014, M0016, M0019, M0023, M0024) all still exist in 2026.11.
 
 **FIR Risk Editorial Position:** "the question to ask is not do we have backups…" and the key action are FIR's read of Mandiant's findings.
