@@ -112,7 +112,7 @@ Full INTEL → FIR Risk INTEL-70
 kind: "steps"
 steps: ["Grok, SpaceX's AI, runs in Tesla's Cybercab", "Starlink is built into the Cybercab", "A joint chip factory with no final terms", "$480 million of Tesla Megapack battery systems at SpaceX", "Tesla owns less than 1% of SpaceX"]
 caption: "What still ties Tesla and SpaceX after merger talks ended on December 7"
-source: "Tesla and SpaceX SEC filings, 2026"
+source: "Tesla and SpaceX SEC filings and company posts, 2026"
 ```
 
 ---
