@@ -1,10 +1,10 @@
-# FIR Risk INTEL-74 — The Merger Is Off. The Dependence Isn't.
+# FIR Risk INTEL-70 — The Merger Is Off. The Dependence Isn't.
 
 **Type:** `FILING INTEL`
 **Date:** December 10, 2026
 **Platform Source:** FIR Risk Tuesday E99 "All Under One Tree" (Tesla and SpaceX SEC filings, including both companies' Form 8-K of December 7, 2026)
 
-![FIR Risk INTEL-74 key fact](images/intel-74-the-merger-is-off.png)
+![FIR Risk INTEL-70 key fact](images/intel-70-the-merger-is-off.png)
 
 ---
 
@@ -21,8 +21,9 @@ What stays in place, from the companies' earlier filings:
 
 - **Tesla's AI assistant comes from SpaceX.** Grok, built by SpaceX's AI business, runs in Tesla's Cybercab robotaxi with "access to Grok Bot and Connectors, which allows users to manage their inbox, calendars, files, chats and tasks." The word "Grok" does not appear in Tesla's annual report or in any of its 2026 quarterly reports.
 - **The chip factory has no final terms.** Tesla told shareholders "our partnership with SpaceX aims to build the largest chip fab ever." SpaceX says the two "have not finalized a variety of details relating to our collaboration, including ... financial terms, intellectual property rights, and the ultimate term," and that "neither Tesla nor Intel are obligated to remain a part of the project."
-- **Tesla's batteries power SpaceX's data centers.** SpaceX bought $480 million of Tesla Megapacks in the first nine months of 2026.
-- **Tesla owns a small piece of its supplier.** It invested $2.0 billion for "an ownership interest of less than 1%" of SpaceX.
+- **Tesla's Megapacks power SpaceX's data centers.** Megapack is Tesla's utility-scale battery storage system (its home product is the Powerwall). SpaceX bought $480 million of Megapacks in the first nine months of 2026, and says its data centers are "integrated with the world's largest Megapack deployment."
+- **Each plans to build on the other's parts.** The planned factory would make chips for "Tesla's Optimus robots and vehicles" and chips for SpaceX's "orbital compute infrastructure." SpaceX's planned office-work AI is meant to run partly on "cost efficient Tesla processors, a critical advantage of our vertical integration."
+- **Ownership runs one way.** Tesla invested $2.0 billion for "an ownership interest of less than 1%" of SpaceX. SpaceX's filings disclose no stake in Tesla. What the two share is a chief executive.
 
 ---
 
@@ -76,9 +77,9 @@ Tesla's Cybercab runs Grok, built by SpaceX's AI business. The word "Grok" does 
 
 The chip factory the two plan together has no final terms. SpaceX says financial terms and intellectual property rights are not settled, and that Tesla is not obligated to remain in the project.
 
-SpaceX bought $480 million of Tesla batteries for its data centers in nine months.
+SpaceX bought $480 million of Tesla Megapacks, its utility-scale battery systems, for its data centers in nine months.
 
-Tesla owns less than 1% of SpaceX.
+Tesla owns less than 1% of SpaceX. SpaceX's filings disclose no stake in Tesla.
 
 A merger would have put these ties inside one company. Now they are dealings between two public companies with different shareholders and the same CEO.
 
@@ -86,7 +87,7 @@ The lesson reaches beyond these two. When something you rely on comes from an af
 
 The action: list what your organization gets from affiliated or closely tied companies without a finished contract. For each one, write down the price, your priority, who owns what is built, and how either side can leave.
 
-FIR Risk INTEL-74 · from FIR Risk Tuesday E99
+FIR Risk INTEL-70 · from FIR Risk Tuesday E99
 
 #RiskManagement #ThirdPartyRisk #Governance #SupplyChain #AI #BoardGovernance
 ```
@@ -97,7 +98,7 @@ Tesla and SpaceX ended merger talks on Dec 7: no agreement on price. The ties re
 
 List what you get from affiliates without a finished contract. Write down price, priority, ownership and exit.
 
-Full INTEL → FIR Risk INTEL-74
+Full INTEL → FIR Risk INTEL-70
 
 #RiskManagement #ThirdPartyRisk
 
@@ -107,7 +108,7 @@ Full INTEL → FIR Risk INTEL-74
 
 ```yaml
 kind: "steps"
-steps: ["Grok, SpaceX's AI, runs in Tesla's Cybercab", "A joint chip factory with no final terms", "$480 million of Tesla batteries in SpaceX data centers", "Tesla owns less than 1% of SpaceX"]
+steps: ["Grok, SpaceX's AI, runs in Tesla's Cybercab", "A joint chip factory with no final terms", "$480 million of Tesla Megapack battery systems at SpaceX", "Tesla owns less than 1% of SpaceX"]
 caption: "What still ties Tesla and SpaceX after merger talks ended on December 7"
 source: "Tesla and SpaceX SEC filings, 2026"
 ```
@@ -117,7 +118,7 @@ source: "Tesla and SpaceX SEC filings, 2026"
 ## SOURCE DATA
 
 **Editorial Frame:**
-First of three INTELs from E99 (Bruce 12/8: best three; weave in the merger news; post Thursday 12/10 because the news is ageing; Thursday is outside the usual Mon/Wed/Fri by his request). Bruce's angle: the interesting point is Tesla's dependence on SpaceX for AI, not Grok in the car as a product. E99's section 8 and action 7 describe the combination as open; this INTEL updates that. No guess at why talks failed beyond the two filings' words. No market, share-price or valuation commentary.
+First of three INTELs from E99, numbered 70 to keep INTEL numbers in date order (Bruce 12/8: later-dated INTELs are renumbered). (Bruce 12/8: best three; weave in the merger news; post Thursday 12/10 because the news is ageing; Thursday is outside the usual Mon/Wed/Fri by his request). Bruce's angle: the interesting point is Tesla's dependence on SpaceX for AI, not Grok in the car as a product. E99's section 8 and action 7 describe the combination as open; this INTEL updates that. No guess at why talks failed beyond the two filings' words. No market, share-price or valuation commentary.
 
 **Fact-Check Notes (verified Dec 8, 2026; files in reports/elon-2026q3/):**
 - Tesla 8-K filed 12/7/2026, Item 8.01 (accession 0001628280-26-077532; filings/tesla_8-K_2026-12-07.htm): "The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated."
@@ -126,7 +127,9 @@ First of three INTELs from E99 (Bruce 12/8: best three; weave in the merger news
 - Grok in Cybercab: Tesla Q3-26 update letter (8-K Ex.99.1), slide 8, as verified for E99. Grok is xAI's model; xAI acquired by SpaceX February 2026 (424B4 p.55).
 - "Grok" 0 hits in tesla_10-K_2026-01-29.txt and the three 2026 10-Qs (grep, 12/8). Tesla Q3 10-Q related-party note: Megapack sales to SpaceX disclosed; "Other transactions with SpaceX and other related parties ... were immaterial."
 - Chip fab: Tesla Q1-26 update letter slide 8 "Our partnership with SpaceX aims to build the largest chip fab ever". SpaceX 424B4 p.58 "have not finalized a variety of details relating to our collaboration, including, but not limited to, financial terms, intellectual property rights, and the ultimate term" (ellipsis marks the omitted "but not limited to"); p.38 "While we have a framework agreement with Tesla, neither Tesla nor Intel are obligated to remain a part of the project".
-- Megapacks: SpaceX Q3 10-Q p.31, purchases $480M in nine months (SpaceX's books; Tesla's books show $626M of revenue, as noted in E99).
+- Megapacks, not Powerwalls: SpaceX Q3 10-Q p.31 (L926) "purchased $ 151 million and $ 480 million, respectively, of Megapack products from Tesla" (SpaceX's books; Tesla's books show $626M of revenue, as noted in E99). 424B4 definitions: "Megapack" refers to a containerized, utility-scale lithium-ion battery energy storage system produced by Tesla. Tesla 10-K: "Powerwall ... is designed to store energy at homes or small commercial facilities." 424B4 (L9687): "Our data centers are integrated with the world's largest Megapack deployment".
+- Cross-supply: Terafab two-chip quote 424B4 p.146 "one type optimized for terrestrial edge and inference to be used primarily in Tesla's Optimus robots and vehicles, and another type optimized for the space environment to be used in our orbital compute infrastructure"; Macrohard "cost efficient Tesla processors, a critical advantage of our vertical integration" 424B4 p.171 ("office-work AI" = Macrohard, our description).
+- SpaceX stake in Tesla: none disclosed. Every "Tesla" mention in SpaceX's Q3 10-Q read 12/8 (Megapack purchases, "Other transactions with Tesla and other related parties ... were immaterial", the combination); no Tesla shareholding. We say "disclose no stake", not "owns none".
 - Stake: Tesla Q3 10-Q p.28 "invested $ 2.00 billion in SpaceX common stock (formerly a preferred share investment in xAI) representing an ownership interest of less than 1 % in March 2026". Fair value $2,865M at Sept 30 (not used in the text).
 - Significant influence: Tesla Q3 10-Q Note 1 "We are presumed to have significant influence over our equity method investment in SpaceX ... as our CEO also serves as the CEO of SpaceX".
 - "Formed their committees in October": Tesla Q3 10-Q (filed 10/22) "The Tesla board of directors has formed a special committee ... comprising disinterested directors to explore deepening Tesla's relationship with SpaceX"; SpaceX Q3 10-Q, as quoted in E99 section 8.
