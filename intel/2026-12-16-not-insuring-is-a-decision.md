@@ -1,4 +1,4 @@
-# FIR Risk INTEL-73 — Not Insuring a Risk Is a Decision. Managing It Is the Next One.
+# FIR Risk INTEL-73 — You Chose Not to Insure It. Now Manage It.
 
 **Type:** `FILING INTEL`
 **Date:** December 16, 2026
@@ -33,7 +33,7 @@ The second and third choices look the same from outside, because neither has an 
 
 The filings show what these two companies decided to keep. They don't describe how each kept risk is managed, so we don't say.
 
-**Our read:** many organizations carry uninsured risks they never chose: a policy exclusion nobody read, a deductible that grew, cover that was dropped to save cost. The discipline worth copying from these filings is naming them. The step we would add is managing them. When you decide against insurance, managing the risk yourself should be the default, and accepting it untouched should be the exception someone signs off on.
+**Our read:** the discipline worth copying from these filings is naming the risks you keep. The step we would add is managing them. When you decide against insurance, managing the risk yourself should be the default, and accepting it untouched should be the exception someone signs off on.
 
 ---
 
@@ -65,7 +65,7 @@ The filings show what these two companies decided to keep. They don't describe h
 ## LINKEDIN POST
 
 ```
-Not insuring a risk is a decision. Managing it is the next one.
+You chose not to insure it. Now manage it.
 
 Tesla and SpaceX tell investors the same thing, in the same words: "we do not maintain as much insurance coverage as many other companies do, and in some cases, we do not maintain any at all."
 
@@ -122,4 +122,4 @@ Third of three INTELs from E99 (Bruce 12/8). Bruce's direction: help companies r
 - Surety bonds: SpaceX Q3 10-Q Note 16 p.29 (L903): "The Company also had surety bonds of $ 470 million for self-insured workers' compensation programs and other governmental licenses at September 30, 2026." The $470M covers both purposes; the text quotes the phrase whole. Graphic line "Workers' compensation: self-insured" rests on "self-insured workers' compensation programs".
 - "Both companies call this a strategy": the word is in the shared heading.
 
-**FIR Risk Editorial Position:** the three choices, "managing the risk yourself should be the default," "found again on the day of the loss," the list of how uninsured risks arise unchosen (exclusions, deductibles, dropped cover) and the key action are FIR's read; no source is cited for how common unchosen retained risk is, so the text says "many organizations" as our observation. Bruce to confirm he is comfortable with that line (11/20 rule: don't assert how organisations behave without a source).
+**FIR Risk Editorial Position:** the three choices, "managing the risk yourself should be the default," "found again on the day of the loss" and the key action are FIR's read. An unsourced line about how many organizations carry uninsured risks they never chose was cut on Bruce's instruction (12/8). Title changed 12/8 after Bruce asked what the first one meant.
