@@ -157,7 +157,8 @@
         "platform": "linkedin",
         "file": "intel/2026-12-10-the-merger-is-off.md",
         "at": "2026-12-10 06:45",
-        "error": "2026-12-10T17:17:30+00:00: RuntimeError: Image init failed 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
+        "posted_at": "2026-12-10T22:48:39+00:00",
+        "post_id": "7536924873630261248"
     },
     {
         "platform": "x",
