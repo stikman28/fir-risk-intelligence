@@ -2,10 +2,10 @@
 
 **Publish Date:** Tuesday, December 15, 2026
 **URL:** https://firrisk.ai/tuesday/e100-stockings-stuffed/
-**Sources:** NVIDIA Corporation Form 10-K (fiscal 2026 and 2025), Forms 10-Q (Q3 FY27, filed December 9, 2026; Q2 FY27; Q2 and Q3 FY26), notification of late filing (Form 12b-25, December 4, 2026), current reports (8-K) and Q3 FY27 earnings release, CFO commentary and supplemental information, proxy statement (May 12, 2026); Intel Corporation Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), proxy statement (March 23, 2026); Broadcom Inc. Form 10-K (fiscal 2025 and 2024), Form 10-Q (Q3 FY26), current reports (8-K), proxy statement (March 2, 2026); Advanced Micro Devices, Inc. Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), current reports (8-K), Form S-3ASR (November 23, 2026), proxy statement (March 27, 2026); Taiwan Semiconductor Manufacturing Company Limited Form 20-F (2025 and 2024) and Forms 6-K (2026); Anthropic, PBC final prospectus (424B4, November 19, 2026) and Form 8-K (November 25, 2026) · threading: E97 (The Capacity Race), E99 (All Under One Tree)
+**Sources:** NVIDIA Corporation Form 10-K (fiscal 2026 and 2025), Forms 10-Q (Q3 FY27, filed December 9, 2026; Q2 and Q1 FY27; Q2 and Q3 FY26), notification of late filing (Form 12b-25, December 4, 2026), current reports (8-K) and Q3 FY27 earnings release, CFO commentary and supplemental information, proxy statement (May 12, 2026); Intel Corporation Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), proxy statement (March 23, 2026); Broadcom Inc. Form 10-K (fiscal 2025 and 2024), Form 10-Q (Q3 FY26), current reports (8-K), proxy statement (March 2, 2026); Advanced Micro Devices, Inc. Form 10-K (2025 and 2024), Form 10-Q (Q3 2026), current reports (8-K), Form S-3ASR (November 23, 2026), proxy statement (March 27, 2026); Taiwan Semiconductor Manufacturing Company Limited Form 20-F (2025 and 2024) and Forms 6-K (2026); Anthropic, PBC final prospectus (424B4, November 19, 2026) and Form 8-K (November 25, 2026) · threading: E97 (The Capacity Race), E99 (All Under One Tree)
 **Analysis:** FIR Risk Advisory, from SEC filings retrieved from EDGAR
 
-<!-- DRAFT v5 (12/10, Bruce: no closing-price comparison, we are not investment advisors; keep the risk factor with one line of comment; publish Tue 12/15, sneak peek Fri 12/11): dated closes and the 37% removed, SNEAK PEEK posts added. DRAFT v4 (12/10, Bruce: keep section 10 fact based; give NVIDIA's new risk factors, the $222B due next fiscal year and the share price their place): new section 11 (risk factors added this quarter, incl. NVIDIA's own share-price risk factor and closing prices), section 6 maturity of commitments, Bottom Line, intro note on share prices, cyber now section 12, action 7, social posts, Source Data. DRAFT v3 (12/9): NVIDIA Q3 FY27 10-Q (filed 12/9) and 8-K of 12/9 read; all [10-Q] markers resolved; sections 1, 3, 4, 6, 7, 8, 9, 10, action 7, Learn More, social posts and Source Data updated. DRAFT v2 (12/8): NVIDIA late-filing notice (Form 12b-25, filed 12/4) added to sections 1 and 10, action 7, Learn More and Source Data. DRAFT v1 (11/30).  Hero image v3 from Bruce 11/30: logos allowed, tags removed, NVIDIA card reads GPU. -->
+<!-- v6 (12/11, Bruce's final review): section 5 'What is changing' (TSMC Arizona, Intel 18A, Terafab); sneak peek rewritten around insights, with the page link. DRAFT v5 (12/10, Bruce: no closing-price comparison, we are not investment advisors; keep the risk factor with one line of comment; publish Tue 12/15, sneak peek Fri 12/11): dated closes and the 37% removed, SNEAK PEEK posts added. DRAFT v4 (12/10, Bruce: keep section 10 fact based; give NVIDIA's new risk factors, the $222B due next fiscal year and the share price their place): new section 11 (risk factors added this quarter, incl. NVIDIA's own share-price risk factor and closing prices), section 6 maturity of commitments, Bottom Line, intro note on share prices, cyber now section 12, action 7, social posts, Source Data. DRAFT v3 (12/9): NVIDIA Q3 FY27 10-Q (filed 12/9) and 8-K of 12/9 read; all [10-Q] markers resolved; sections 1, 3, 4, 6, 7, 8, 9, 10, action 7, Learn More, social posts and Source Data updated. DRAFT v2 (12/8): NVIDIA late-filing notice (Form 12b-25, filed 12/4) added to sections 1 and 10, action 7, Learn More and Source Data. DRAFT v1 (11/30).  Hero image v3 from Bruce 11/30: logos allowed, tags removed, NVIDIA card reads GPU. -->
 
 ---
 
@@ -142,7 +142,13 @@ Every stocking has the same label inside.
 
 **TSMC names no one.** Its ten largest customers made up 78% of its 2025 revenue, up from 70% in 2023. Its second-largest customer grew from 12% to 17%. The 20-F gives no names, and we don't match them to the other four. On Taiwan, TSMC's own filing is brief: one sentence notes that markets have treated tensions between Taiwan and China "as occasions to depress general market prices." The phrase "cross-strait" doesn't appear.
 
-**What it means.** Four of the five depend on the same foundry for their most advanced chips, and that foundry depends on a handful of customers. The customers' filings describe the operational dependence more fully than the foundry's own. For a reader, the practical question is not whether your AI provider uses TSMC, since almost all of them do through these four, but what your provider's plan is if that capacity is delayed or rationed.
+**What is changing.** The concentration is being worked on, and the filings show how far that has got.
+
+- **TSMC in the U.S.** TSMC Arizona "plans to build and operate multiple advanced semiconductor manufacturing facilities in Phoenix, Arizona." TSMC reports: "Our first facility successfully entered high volume production at the end of 2024. Construction of our second facility is ongoing, and the construction of our third facility commenced in 2025." Its table of fabs lists the Arizona fab's most advanced technology in volume production as 5 nanometer, against 3 and 2 nanometer at its newest fabs in Taiwan. The filing gives no share of output for Arizona, and it still says: "The majority of our principal executive officers and our principal production facilities are located in the R.O.C."
+- **Intel as a second source.** "At the start of 2026, we released our first products manufactured on Intel 18A, our most advanced leading-edge semiconductor manufacturing technology, or node, in high volume production." Intel has not yet signed a significant outside customer for its foundry (section 9).
+- **New entrants.** SpaceX's prospectus describes Terafab, a chip-making initiative with Tesla and Intel (E99). So far it is a framework: "Any specific projects undertaken pursuant to this framework will be subject to separate negotiations and agreements."
+
+**What it means.** Four of the five depend on the same foundry for their most advanced chips, and that foundry depends on a handful of customers. The customers' filings describe the operational dependence more fully than the foundry's own. The alternatives are real but early, and the most advanced processes are still made in Taiwan. For a reader, the practical question is not whether your AI provider uses TSMC, since almost all of them do through these four, but what your provider's plan is if that capacity is delayed or rationed.
 
 ---
 
@@ -368,36 +374,40 @@ Find all editions on firrisk.ai: https://firrisk.ai/tuesday/
 ```
 Sneak peek: our 100th edition lands Tuesday.
 
-We read the SEC filings of the five companies behind almost every AI chip: NVIDIA, Intel, Broadcom, AMD and TSMC. NVIDIA filed its quarterly report on Wednesday, three weeks after its results. Three things from it:
+We read the SEC filings of NVIDIA, Intel, Broadcom, AMD and TSMC. The AI supply chain now shares its risk in both directions: suppliers carry their customers' credit risk, and customers carry their suppliers' concentration.
 
-→ $222 billion of NVIDIA's commitments fall due in its next fiscal year, out of $518 billion in total.
-→ Its guarantees on customers' data centres and credit stand at $118 billion. It now says its rights under them "may be subordinated to the rights of other creditors."
-→ It added a risk factor on its own share price, which it says ranged from $239.24 to $125.53 this fiscal year, and another on material weaknesses in its internal controls.
+Four things the filings show:
+
+→ From seller to guarantor. In February NVIDIA wrote "We have not entered into any financing arrangements." Within about nine months, all three AI chip designers stood behind their customers' data-centre leases.
+→ One workshop. Four of the five depend on the fifth, TSMC, for leading-edge chips. Even Intel, which makes its own, buys from it. The customers' filings say more about that dependence than TSMC's own.
+→ Governments as owners. For three of the five, government is no longer only a regulator. It is a shareholder, a funder or a voice in a leadership decision.
+→ The lesson that has nothing to do with chips. One of the five lost and regained its chief executive in 11 days. Two of the others describe a plan for an unplanned CEO departure. Its own proxy statement never mentions succession.
 
 Not investment advice. We read these companies as suppliers to your suppliers.
 
-Tuesday's edition covers all five: who guarantees whom, who depends on one foundry, and what one company's 11 days without its chief executive say about succession planning at any organization.
+The question for every board: if our chief executive left tomorrow, would we be carrying out a plan or making one up?
 
-The question we'll leave with boards: if our chief executive left tomorrow, would we be carrying out a plan or making one up?
-
-FIR Risk Tuesday E100, December 15, on firrisk.ai
+The full edition is on our website now: https://firrisk.ai/tuesday/e100-stockings-stuffed/
 
 #TechnologyRisk #ThirdPartyRisk #AIRisk #Governance #RiskManagement #Boards
 ```
 
 ## Sneak peek: X
 
-Sneak peek: FIR Risk's 100th edition lands Tuesday. We read the SEC filings of NVIDIA, Intel, Broadcom, AMD and TSMC side by side.
+Sneak peek: FIR Risk's 100th edition lands Tuesday.
 
-From NVIDIA's quarterly report, filed Wednesday:
+We read the SEC filings of NVIDIA, Intel, Broadcom, AMD and TSMC. The AI supply chain now shares its risk in both directions: suppliers carry their customers' credit risk, and customers carry their suppliers' concentration.
 
-→ $222B of its $518B commitments fall due next fiscal year
-→ $118B of guarantees on customers' data centres and credit
-→ New risk factors on its own share price ($239.24 to $125.53 this fiscal year) and on its internal controls
+Four things the filings show:
+
+→ From seller to guarantor. In February NVIDIA wrote "We have not entered into any financing arrangements." Within about nine months, all three AI chip designers stood behind their customers' data-centre leases.
+→ One workshop. Four of the five depend on the fifth, TSMC, for leading-edge chips. Even Intel, which makes its own, buys from it. The customers' filings say more about that dependence than TSMC's own.
+→ Governments as owners. For three of the five, government is no longer only a regulator. It is a shareholder, a funder or a voice in a leadership decision.
+→ The lesson that has nothing to do with chips. One of the five lost and regained its chief executive in 11 days. Two of the others describe a plan for an unplanned CEO departure. Its own proxy statement never mentions succession.
 
 Not investment advice. Board question: if our CEO left tomorrow, would we be following a plan or making one up?
 
-Full edition Tuesday, December 15, on firrisk.ai
+Read the full edition: https://firrisk.ai/tuesday/e100-stockings-stuffed/
 
 #AIRisk #Governance
 
@@ -462,6 +472,7 @@ Share price (changed 12/10 on Bruce's direction: the stock has taken a large hit
 - DRAFT v4 additions (12/10). Risk factors: Q3 10-Q Item 1A pp.40–51 (L1088–1237) lists 12 changed risk factors (headings at L1091, 1097, 1099, 1107, 1139, 1143, 1153, 1159, 1178, 1189, 1226, 1234). Compared sentence by sentence with the FY26 10-K and the Q1 (filed 5/20/2026, accession 0001045810-26-000052, pulled 12/10: filings/nvda_10-Q_2026-05-20.htm, txt/nvda_10-Q_2026-05-20.txt) and Q2 10-Qs; output in session scratchpad (e100_rfdiff). Headings with 0 hits in all three earlier reports: "Our stock price has been volatile", "We have identified material weaknesses", "Government restrictions may negatively impact our business and the Hugging Face platform". The talent and litigation headings are also reworded but cover topics the 10-K already had, so we count three, not five. Every section 11 quote was checked as absent from the three earlier reports (key phrases: "subordinated", "clearances", "moratoria", "concentrated in the AI ecosystem", "Our neocloud partners have experienced", "impairment losses on non-marketable", "AI-generated code", "permanently impair", "sustainability of spending on AI": 0 hits each before Q3). "Smaller cloud partners" = filing's "Our neocloud partners". "permanently impair" sentence sits in the international-sales risk factor (L1140 area), about trade restrictions and domestic-supplier policies.
 - Share price: 10-Q L1097–1098 p.40 (heading; "ranged from a high of $239.24 to a low of $125.53 per share" for "fiscal year 2027 to date"; investor-concerns and investigations sentences); retention sentence L1096. Bruce 12/10: no closing-price comparison (not investment advisors); one line of comment only. "Between about $214 and $125.53" in the six weeks to the filing = highest and lowest daily close from 10/28 to 12/9 (Yahoo Finance, pulled 12/10: high $213.66 on 10/29 rounded to "about $214"; low $125.53 on 11/20, which equals the low in the 10-Q). This is the only non-filing figure in the edition. Bruce's note said "high 210": $210.96 was the quarter-end close (10/23), just outside the six weeks. ⚠ Re-pull the day before publishing; if a close falls below $125.53, update the low.
 - Commitments schedule: 10-Q table L616–622 p.18: Remainder of 2027 $82B; 2028 $222B (supply and capacity $203B); 2029 $103B; total $518B. $304B = 82 + 222 [computed]. "To January 2027 / 2028" = NVIDIA fiscal years end on the last Sunday of January. Revenue nine months $293,681M (L90); net cash provided by operating activities nine months $122,675M (L268); liquidity sentence and $53.5B / $44.2B L1007 p.36; repurchases $62.1B first nine months L1240 p.52; "may be cancelable, rescheduled, or adjustable" and "Changes to these agreements may result in additional costs." L623. Not stated by NVIDIA: how much of the $222B is cancellable.
+- Section 5 "What is changing" (added 12/11): TSMC 20-F FY25 txt L1571–1576 (TSMC Arizona; first facility high volume production end of 2024; second under construction; third commenced 2025); fab table L959–1037 (columns: Fab, year of commencement, wafer size, "The most advanced technology for volume production", in nanometers as of 2025 year-end): Fab 21 (Arizona) 2024, 12-inch, 5; Fab 18 = 3, Fabs 20 and 22 = 2 (Hsinchu and Southern Taiwan Science Parks, footnote 1); "The majority of our principal executive officers and our principal production facilities are located in the R.O.C." L423. No Arizona share of capacity or revenue is given. Plants are in Arizona (Bruce asked about Nevada). Intel 10-Q Q3'26 L909 (18A sentence). SpaceX 424B4 (6/12/2026) L985–989 (Terafab framework sentence; E99 source). AMD is fabless for these products (10-Q p.41, already quoted). Sneak peek claims: "three of the five" governments = Intel (shareholder), TSMC (CHIPS funding and guarantee), NVIDIA (White House input on reinstatement), all section 9; "Two of the others" = Broadcom and Intel (section 10 table).
 - Financing: NVDA 10-K FY26 L459 p.23 "We have not entered into any financing arrangements."; 10-Q Q2 FY27 L1024 p.34 new heading; p.34 buy-back sentence; L474 p.14 "longer payment terms ranging from 90 days up to one year". 8-K 8/17 L36 "$105 billion", ~4.25 GW, tenant "An affiliate of OpenAI Group PBC" (lowercased "an" mid-sentence). Max exposure $118.0B and "To date, we have not made any payments related to our guarantees." CFO commentary L82–90.
 - Broadcom: 10-Q Q3 FY26 L1156 p.36 XPV backstops sentence; ~$29B p.24; 8-K 10/27 Item 2.03 ~$43B "upon the deployment of the AI racks". Additivity not stated.
 - AMD: 10-Q Q3'26 p.59 heading + "we guarantee certain partners data center lease obligations to third parties" + CSP capacity sentence; p.17 $7.7B up to 15 years; p.18 $750M.
