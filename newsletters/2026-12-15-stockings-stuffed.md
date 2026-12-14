@@ -64,13 +64,13 @@ Boards don't need a view on chip stocks or on any one CEO. The chip family's fil
 
 ## 2. What's in each stocking
 
-| Stocking | What's new in the disclosed risk |
-|---|---|
-| **NVIDIA** | Guarantees of up to $118 billion on customers' data-centre leases and credit; $518 billion of future commitments; a $10 billion stake in Anthropic; a CEO who left and returned in 11 days |
-| **Intel** | A risk factor warning it may stop pursuing leading-edge manufacturing if no major customer signs up for its next process; the U.S. government as a top shareholder |
-| **Broadcom** | Backstops of about $29 billion and $43 billion on customers' AI equipment leases; purchase commitments up from $132 million to $126.8 billion; the word "bubble" in a risk factor |
-| **AMD** | $7.7 billion of lease guarantees; warrants for up to 320 million AMD shares held by two AI customers; $2.5 billion in Anthropic, with up to $2.5 billion more tied to GPU deliveries |
-| **TSMC** | Top 10 customers at 78% of revenue, none named; a 2026 capital budget of $52–56 billion; a China plant on a one-year export licence instead of a permanent one |
+What's new in each company's disclosed risk:
+
+- **NVIDIA.** Guarantees of up to $118 billion on customers' data-centre leases and credit; $518 billion of future commitments; a $10 billion stake in Anthropic; a CEO who left and returned in 11 days.
+- **Intel.** A risk factor warning it may stop pursuing leading-edge manufacturing if no major customer signs up for its next process; the U.S. government as a top shareholder.
+- **Broadcom.** Backstops of about $29 billion and $43 billion on customers' AI equipment leases; purchase commitments up from $132 million to $126.8 billion; the word "bubble" in a risk factor.
+- **AMD.** $7.7 billion of lease guarantees; warrants for up to 320 million AMD shares held by two AI customers; $2.5 billion in Anthropic, with up to $2.5 billion more tied to GPU deliveries.
+- **TSMC.** Top 10 customers at 78% of revenue, none named; a 2026 capital budget of $52–56 billion; a China plant on a one-year export licence instead of a permanent one.
 
 The rest of this edition takes the risks one at a time.
 
@@ -106,15 +106,13 @@ The family also invests in its customers.
 
 **Anthropic's IPO.** On November 20, alongside its IPO, Anthropic sold about $26.0 billion of shares in a private placement to seven buyers. Its prospectus lists the amounts:
 
-| Buyer | Amount |
-|---|---|
-| Google | about $10.0 billion |
-| NVIDIA | about $10.0 billion |
-| AMD | about $2.5 billion |
-| Broadcom | about $1.0 billion |
-| Micron | about $1.0 billion |
-| Microsoft | about $1.0 billion |
-| TSMC (through TSMC Partners, Ltd.) | about $500 million |
+- **Google:** about $10.0 billion
+- **NVIDIA:** about $10.0 billion
+- **AMD:** about $2.5 billion
+- **Broadcom:** about $1.0 billion
+- **Micron:** about $1.0 billion
+- **Microsoft:** about $1.0 billion
+- **TSMC (through TSMC Partners, Ltd.):** about $500 million
 
 Four of the five chip companies bought. Intel did not.
 
@@ -179,13 +177,13 @@ NVIDIA's view: "We believe that we have sufficient liquidity to meet our operati
 
 ## 7. Fewer, bigger customers
 
-| Company | What the filings show |
-|---|---|
-| NVIDIA | Two direct customers at 22% and 14% of fiscal 2026 revenue (a year earlier: three at 12%, 11% and 11%). Third quarter: three at 14%, 11% and 11%. Two customers owe 35% of its receivables. |
-| Broadcom | Top five end customers about 55% of third-quarter revenue, up from about 40% a year earlier. One distributor handles 50% of revenue. |
-| Intel | Three largest customers 43% of 2025 revenue. |
-| TSMC | Top 10 at 78%; the second-largest up from 12% to 17%. |
-| AMD | No customer at 10% or more, though its risk factor still says "We depend on a small number of customers." |
+What the filings show about each company's largest customers:
+
+- **NVIDIA.** Two direct customers at 22% and 14% of fiscal 2026 revenue (a year earlier: three at 12%, 11% and 11%). Third quarter: three at 14%, 11% and 11%. Two customers owe 35% of its receivables.
+- **Broadcom.** Top five end customers about 55% of third-quarter revenue, up from about 40% a year earlier. One distributor handles 50% of revenue.
+- **Intel.** Three largest customers 43% of 2025 revenue.
+- **TSMC.** Top 10 at 78%; the second-largest up from 12% to 17%.
+- **AMD.** No customer at 10% or more, though its risk factor still says "We depend on a small number of customers."
 
 NVIDIA adds an indirect dependence: "one AI research and deployment company contributed a meaningful amount of our revenue by purchasing cloud services from our customers." It isn't named.
 
@@ -267,15 +265,13 @@ We report the facts here, not the story. The lesson applies to any organization.
 
 NVIDIA's 2026 proxy statement doesn't use the word "succession" at all. Its board had no chair: it chose "an independent Lead Director, rather than a chairperson," whose duties include "Presiding over Board meetings when the CEO is not present." It had three board committees.
 
-**How the rest of the family describes it:**
+**What each company's proxy or annual report says about succession:**
 
-| Company | What its proxy or annual report says about succession |
-|---|---|
-| Broadcom | "CEO succession planning is a top priority for our Board." It has "both a longer-term CEO succession plan and an interim contingency CEO succession plan." |
-| Intel | "a long-term program for effective development and succession planning of our CEO and other senior leadership, as well as short-term contingency plans for unplanned departures and other events." |
-| AMD | Its Compensation Committee "oversees organizational risks, including leadership succession." |
-| TSMC | Renamed a board committee in 2023 to strengthen "its responsibility of reviewing the Company's succession planning pipeline for senior executives." |
-| NVIDIA | No mention of succession in the 2026 proxy statement. |
+- **Broadcom.** "CEO succession planning is a top priority for our Board." It has "both a longer-term CEO succession plan and an interim contingency CEO succession plan."
+- **Intel.** "a long-term program for effective development and succession planning of our CEO and other senior leadership, as well as short-term contingency plans for unplanned departures and other events."
+- **AMD.** Its Compensation Committee "oversees organizational risks, including leadership succession."
+- **TSMC.** Renamed a board committee in 2023 to strengthen "its responsibility of reviewing the Company's succession planning pipeline for senior executives."
+- **NVIDIA.** No mention of succession in the 2026 proxy statement.
 
 Two of the five describe a plan for exactly what NVIDIA faced: an unplanned departure.
 
