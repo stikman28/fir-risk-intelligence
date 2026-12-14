@@ -450,6 +450,86 @@ FIR Risk Tuesday E100
 
 ---
 
+## X ARTICLE
+
+<!-- Added 12/14 (Bruce): X gets a short cut, the opening through The One Sentence Your Board Needs, plus the seven actions and the section list, with the full edition on firrisk.ai. Plain text, ready to paste; section labels in capitals become headings in the X editor. Bruce posts manually; not for any queue. The opening text is copied from the edition above: if that changes, change it here too. -->
+
+```
+Stockings Stuffed: How the Chip Family Shares Its Risk
+
+[IMAGE: images/e100-stockings-stuffed.jpg]
+
+FIR Risk Tuesday E100
+
+Hang five stockings: NVIDIA, Intel, Broadcom, AMD and TSMC. Look inside and you find more than chips. You find guarantees on data-centre leases worth more than $100 billion, shares in the AI labs that buy the chips, a promise to buy back cloud capacity nobody else rents, and a single workshop in Taiwan that makes most of what's in four of the stockings.
+
+For our 100th edition we read the chip family's SEC filings side by side: every risk factor, the latest quarterly reports, the current reports since July and this year's proxy statements. Together they show an industry that no longer just sells to the AI boom. It now finances it, owns part of it and guarantees it. Here is what changed in their disclosed risk, where the five agree, where they differ, and what it means for anyone who buys AI or cloud services.
+
+WHY READ FIVE COMPANIES TOGETHER
+
+This is our 100th FIR Risk Tuesday. Thank you for reading.
+
+In E97 we read big tech's filings as suppliers to everyone else. In E99 we read Elon Musk's companies as one family, including SpaceX's 325,000 NVIDIA GPUs. This edition goes one level down, to the companies that design and make the chips behind almost all of that capacity.
+
+Few organizations buy from these five directly. Almost every organization depends on them through its cloud provider, its AI tools and its laptops. Their risk reaches you through your suppliers, and the filings show that it now travels in new ways.
+
+This is not investment analysis. We give no view on valuations or on where any share price goes. We are reading these companies as suppliers to the suppliers. Where a company reports its own share price as a risk, as NVIDIA now does, we report what it says (section 11 of the full edition).
+
+Risk is there to be managed. We work to understand it so organizations can adopt new technology and innovation with their eyes open.
+
+— Bruce, FIR Risk Advisory
+
+BOTTOM LINE
+
+A year ago the chip family sold chips. Its 2026 filings show something different. NVIDIA, Broadcom and AMD now guarantee their customers' data-centre leases and promise to buy back cloud capacity their partners can't rent out. Four of the five bought shares in Anthropic's IPO. They have committed hundreds of billions of dollars to supplies, much of it memory, ahead of demand. Four of them depend on one foundry, TSMC, for their leading-edge chips. And in November, the largest of them lost and regained its chief executive in 11 days, with no succession plan described in its proxy statement. Its quarterly report, filed three weeks late, says its internal controls were not effective. The same report shows $222 billion of commitments falling due in its next fiscal year, and adds risk factors on its controls and on its own share price.
+
+The AI supply chain now shares its risk in both directions: suppliers carry their customers' credit risk, and customers carry their suppliers' concentration. If your organization depends on AI or cloud services, your exposure runs through this family. Ask your critical providers what their suppliers depend on, and ask your own board who leads if your leader leaves tomorrow.
+
+THE ONE SENTENCE YOUR BOARD NEEDS
+
+If our chief executive left tomorrow, or our biggest customer couldn't pay, would the board be carrying out a plan or making one up?
+
+Boards don't need a view on chip stocks or on any one CEO. The chip family's filings show two kinds of event that most plans treat as unlikely and that happened, or became contractually possible, this year: a chief executive leaving overnight, and a supplier exposed to its customers' ability to pay. The board's question is whether its own organization has decided in advance who acts, and how, when either one happens. The answer is management's to give (see the seven actions below).
+
+SEVEN LINES FOR YOUR RISK REGISTER
+
+Now: leadership and the chain
+1. Succession, overnight. Have a written plan for an unplanned CEO departure, not only a long-term pipeline: who leads tomorrow, who decides, and who tells customers, lenders and regulators. Test it once a year.
+2. Key people, named. List the people whose loss would change your strategy or your key relationships, at your organization and at your critical suppliers, and plan for each.
+3. Map the chain. Ask your critical AI and cloud providers which chip suppliers, foundries and memory makers they depend on, and how concentrated that dependence is.
+
+Next: contracts and reviews
+4. Supply allocation terms. Where you buy AI capacity, ask how it is allocated when supply is short, and put priority and notice terms in the contract.
+5. Credit runs both ways. When you assess a technology supplier, ask whether it guarantees or finances its own customers, and how much of its revenue comes from a few of them.
+6. Export and designation triggers. Check whether any critical supplier or customer could be affected by an export designation, licence renewal or ownership rule, and what you would do if one were cut off.
+
+Future: watch the signals
+7. Watch three things. NVIDIA's next filings, whether any chip-family guarantee is ever called, and Intel's 14A customer decision.
+
+IN THE FULL EDITION
+
+The evidence behind each point, quoted from the filings, in twelve sections:
+
+1. How we read the filings
+2. What's in each stocking
+3. The suppliers now underwrite their customers
+4. They own pieces of the AI labs
+5. One workshop
+6. Committed before the demand arrives
+7. Fewer, bigger customers
+8. Export controls changed shape
+9. Intel's fork in the road, and governments as owners
+10. Eleven days: key-person risk and succession
+11. What NVIDIA added to its risk factors
+12. Cyber: the same three themes
+
+Read the full edition: https://firrisk.ai/tuesday/e100-stockings-stuffed/
+
+Disclosure: FIR Risk uses AI models from several providers, including Anthropic.
+```
+
+---
+
 ## SOURCE DATA
 
 **Editorial Frame:**
