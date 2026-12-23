@@ -240,11 +240,15 @@
     {
         "platform": "linkedin",
         "file": "intel/2026-12-23-prompt-injection-wont-be-solved.md",
-        "at": "2026-12-23 06:45"
+        "at": "2026-12-23 06:45",
+        "posted_at": "2026-12-23T17:36:57+00:00",
+        "post_id": "7541557472466096129"
     },
     {
         "platform": "x",
         "file": "intel/2026-12-23-prompt-injection-wont-be-solved.md",
-        "at": "2026-12-23 06:50"
+        "at": "2026-12-23 06:50",
+        "posted_at": "2026-12-23T17:36:59+00:00",
+        "post_id": "2135791790330658840"
     }
 ]
